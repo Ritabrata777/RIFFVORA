@@ -1,0 +1,3423 @@
+(kicad_sch(version 20250114)(generator "eeschema")(uuid "8ed5616c-d95e-5054-9fa6-f1cc5c594087")(paper "A2")(title_block(title "RIFFVORA   /   Distortion + Delay")(rev "A1")(company "RIFFVORA   |   Prototype engineering"))(lib_symbols
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R_Potentiometer"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "RV"
+			(at -4.445 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Potentiometer"
+			(at -2.54 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "POT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "resistor variable"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Potentiometer*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_Potentiometer_0_1"
+			(rectangle
+				(start 1.016 2.54)
+				(end -1.016 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 1.524 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_Potentiometer_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_0_1"
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "D_Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "RIFFVORA:OPA2134"
+		(pin_names
+			(offset 0.127)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OPA2134"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa134.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual SoundPlus High Performance Audio Operational Amplifiers, DIP-8/SOIC-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "dual opamp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(embedded_fonts no)
+	(symbol "OPA2134_1_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "OPA2134_2_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "OPA2134_3_1"
+			(pin power_in line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 7.62 270)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Audio:PT2399"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PT2399"
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.princeton.com.tw/Portals/0/Product/PT2399_1.pdf"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Echo Processor IC, DIP-16"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "CMOS ADC DAC 44K Digital processing VCO"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "DIP*W7.62mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PT2399_0_1"
+			(rectangle
+				(start -10.16 15.24)
+				(end 10.16 -15.24)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "PT2399_1_1"
+			(pin power_in line
+				(at -12.7 12.7 0)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 10.16 0)
+				(length 2.54)
+				(name "REF"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "DGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "CLK_O"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "VCO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "CC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -12.7 -12.7 0)
+				(length 2.54)
+				(name "CC0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 -12.7 180)
+				(length 2.54)
+				(name "OP1-OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 -10.16 180)
+				(length 2.54)
+				(name "OP1-IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 -5.08 180)
+				(length 2.54)
+				(name "OP2-IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(name "OP2-OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 2.54 180)
+				(length 2.54)
+				(name "LPF2-IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 5.08 180)
+				(length 2.54)
+				(name "LPF2-OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 10.16 180)
+				(length 2.54)
+				(name "LPF1-OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 12.7 180)
+				(length 2.54)
+				(name "LPF1-IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Regulator_Linear:L7805"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -3.81 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L7805"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.635 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf"
+			(at 0 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Positive 1.5A 35V Linear Regulator, Fixed Output 5V, TO-220/TO-263/TO-252"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Voltage Regulator 1.5A Positive"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO?252* TO?263* TO?220*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "L7805_0_1"
+			(rectangle
+				(start -5.08 1.905)
+				(end 5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "L7805_1_1"
+			(pin power_in line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Switch:SW_SPDT"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_SPDT_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 0.254) (xy 1.651 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 -2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_SPDT_1_1"
+			(rectangle
+				(start -3.175 3.81)
+				(end 3.175 -3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(text "01    /    Protected supply and references"(exclude_from_sim no)(at 18.0000 19.0000 0)(effects(font(size 2 2))(justify left))(uuid "ae8177d8-6899-5877-9098-b03137ceeb8a"))
+(text "VP feeds the regulator. VA feeds both dual amplifiers. VB is the analog midpoint."(exclude_from_sim no)(at 18.0000 25.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "ed2139b3-ea66-55b2-83e5-0f210f0537ab"))
+(wire(pts(xy 34.2900 39.3700)(xy 31.7500 39.3700))(stroke(width 0)(type default))(uuid "11f705e1-c6e0-57cd-bce9-401f46fb47f5"))
+(label "DC"(at 31.7500 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "5d908a3a-b88b-585d-90dc-e4baeb48a707"))
+(wire(pts(xy 34.2900 41.9100)(xy 31.7500 41.9100))(stroke(width 0)(type default))(uuid "86d5c7c2-9936-5e47-8604-9bb13f750199"))
+(label "GND"(at 31.7500 41.9100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "2543d0a3-b19e-50fc-8da7-9ff4543c2f7b"))
+(symbol(lib_id "Connector_Generic:Conn_01x02")(at 39.3700 39.3700 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "a88e538d-9a34-5a6d-a6ea-11dbd465c546")(property "Reference" "J1"(at 39.3700 31.3700 0)(effects(font(size 1.2 1.2))))(property "Value" "SUPPLY"(at 39.3700 33.9100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm"(at 39.3700 36.4500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "08ae2c76-595d-54b5-8fe3-708c94b9da80"))(pin "2"(uuid "24872d14-bacf-5a41-826a-edbf9ae285ca"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J1")(unit 1)))))
+(wire(pts(xy 81.2800 39.3700)(xy 78.7400 39.3700))(stroke(width 0)(type default))(uuid "abd5c686-9a76-5935-84ab-3b67316e1d3a"))
+(label "VP"(at 78.7400 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "09f53a3e-c414-57cf-9e3f-c5ed24a5faac"))
+(wire(pts(xy 88.9000 39.3700)(xy 91.4400 39.3700))(stroke(width 0)(type default))(uuid "95258c40-b4ec-5783-9ce3-0bc793d32bf9"))
+(label "DC"(at 91.4400 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "d818b25d-5705-589c-8ef5-ac82d3f2d1cf"))
+(symbol(lib_id "Device:D_Schottky")(at 85.0900 39.3700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "d8740cbe-8373-5851-854b-a27fa6f77673")(property "Reference" "D1"(at 85.0900 34.3700 0)(effects(font(size 1.2 1.2))))(property "Value" "1N5817"(at 85.0900 36.9100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"(at 85.0900 39.4500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "68374740-306d-53b8-8886-ec197ea4eceb"))(pin "2"(uuid "b8660a89-1346-5fc4-adcb-cedd87a32b09"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "D1")(unit 1)))))
+(wire(pts(xy 127.0000 39.3700)(xy 124.4600 39.3700))(stroke(width 0)(type default))(uuid "9ca4cb46-de8c-5858-aff2-906947ba1876"))
+(label "VP"(at 124.4600 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "211d6c27-8690-5193-94d5-afd75762766d"))
+(wire(pts(xy 134.6200 39.3700)(xy 137.1600 39.3700))(stroke(width 0)(type default))(uuid "a4c77b99-9cdc-551d-a7eb-8512b8cf0381"))
+(label "GND"(at 137.1600 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "6668e9f6-a5a8-50fc-921c-b279209271c5"))
+(symbol(lib_id "Device:C_Polarized")(at 130.8100 39.3700 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "282a56c5-d277-5343-a223-970a0f0284e0")(property "Reference" "C1"(at 130.8100 34.3700 90)(effects(font(size 1.2 1.2))))(property "Value" "47u"(at 130.8100 36.9100 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"(at 130.8100 39.4500 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "4a55a522-81ce-5e49-b80d-40ed455f4fad"))(pin "2"(uuid "262ffe7e-3711-5ea6-a4d7-c9fa483489c9"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C1")(unit 1)))))
+(wire(pts(xy 168.9100 39.3700)(xy 166.3700 39.3700))(stroke(width 0)(type default))(uuid "38fb9106-7bc9-53fb-bef2-c6c441e2020e"))
+(label "VP"(at 166.3700 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "c4cc884e-ebf0-52e9-9772-8b8e2890a75d"))
+(wire(pts(xy 176.5300 46.9900)(xy 176.5300 49.5300))(stroke(width 0)(type default))(uuid "90f8ccdc-6f8f-540f-99a0-121198db7788"))
+(label "GND"(at 176.5300 49.5300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "02f9715d-ac66-53d9-a1f7-1dbf50d65e17"))
+(wire(pts(xy 184.1500 39.3700)(xy 186.6900 39.3700))(stroke(width 0)(type default))(uuid "9fc60509-24c1-5126-93ac-29edc3d5ca5e"))
+(label "V5"(at 186.6900 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "8a2b3c6b-16ab-5768-9ad6-2f8f7613d890"))
+(symbol(lib_id "Regulator_Linear:L7805")(at 176.5300 39.3700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "538d1975-46be-5335-aed8-cdb5cf4dc77e")(property "Reference" "U4"(at 183.5300 31.3700 0)(effects(font(size 1.2 1.2))))(property "Value" "L7805CV"(at 183.5300 33.9100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"(at 183.5300 36.4500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "3965cb21-65c3-51b1-a1e9-a8a53ebb02ba"))(pin "2"(uuid "a09f8bcd-7274-504c-a408-65f7abb3aed3"))(pin "3"(uuid "a7d7cbd7-1324-5f62-9f65-0d32b420c0d3"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U4")(unit 1)))))
+(wire(pts(xy 35.5600 62.2300)(xy 33.0200 62.2300))(stroke(width 0)(type default))(uuid "75f27a54-183e-5911-bb10-2db70e7b9dbe"))
+(label "VP"(at 33.0200 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "3e5f925c-6cf1-5e7b-9f7a-229cf1e01cc7"))
+(wire(pts(xy 43.1800 62.2300)(xy 45.7200 62.2300))(stroke(width 0)(type default))(uuid "e1146702-fe49-563a-885b-98030f5ce7ec"))
+(label "GND"(at 45.7200 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "0fd8edcc-81be-575f-a76e-e0c7d40cda03"))
+(symbol(lib_id "Device:C")(at 39.3700 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "d0a69b93-2acc-5993-9c2b-34766dcdc8a7")(property "Reference" "C2"(at 39.3700 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "330n"(at 39.3700 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 39.3700 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b022f065-46ba-55b7-951b-9dfe316e2a8d"))(pin "2"(uuid "5cfa6cf4-bf89-51bc-ba74-6a38a27c395b"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C2")(unit 1)))))
+(wire(pts(xy 81.2800 62.2300)(xy 78.7400 62.2300))(stroke(width 0)(type default))(uuid "9a4db216-2bb6-583b-8a0f-e1920f9245d4"))
+(label "V5"(at 78.7400 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "82a8b452-950c-5bef-b9ad-dd953e919139"))
+(wire(pts(xy 88.9000 62.2300)(xy 91.4400 62.2300))(stroke(width 0)(type default))(uuid "3622a4ad-b630-5966-a406-9c3364a717a1"))
+(label "GND"(at 91.4400 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "431ede3b-9faa-5afc-b87b-b8d920413afb"))
+(symbol(lib_id "Device:C")(at 85.0900 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "5f579115-f590-5d02-af73-f4f2330f0f33")(property "Reference" "C3"(at 85.0900 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 85.0900 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 85.0900 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "813bc5e9-f40a-5f33-8f19-a626bc505c19"))(pin "2"(uuid "5024c485-5342-5a45-b3a9-27de81387264"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C3")(unit 1)))))
+(wire(pts(xy 127.0000 62.2300)(xy 124.4600 62.2300))(stroke(width 0)(type default))(uuid "381de238-9e5a-5308-b1c2-d66d1ccace99"))
+(label "V5"(at 124.4600 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "586e57be-aef7-56d9-806b-ca9d9f29807d"))
+(wire(pts(xy 134.6200 62.2300)(xy 137.1600 62.2300))(stroke(width 0)(type default))(uuid "f9161a54-4e80-5987-aaab-eb91f4b1f521"))
+(label "GND"(at 137.1600 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "7b8040a9-32d8-5ac5-adff-3ab1c9bc6d57"))
+(symbol(lib_id "Device:C_Polarized")(at 130.8100 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "7d767fdf-35f0-5436-98da-913ccb446a64")(property "Reference" "C4"(at 130.8100 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "47u"(at 130.8100 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"(at 130.8100 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "7050a763-600b-5fbc-95e9-a5cd924c7425"))(pin "2"(uuid "a06eb32c-95da-5666-b77d-358eb2e711e6"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C4")(unit 1)))))
+(wire(pts(xy 172.7200 62.2300)(xy 170.1800 62.2300))(stroke(width 0)(type default))(uuid "dde1e8e0-3dee-5472-9ca6-7529af1c1c8e"))
+(label "V5"(at 170.1800 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "7e804f35-ee54-55ea-af31-c5d76b55c059"))
+(wire(pts(xy 180.3400 62.2300)(xy 182.8800 62.2300))(stroke(width 0)(type default))(uuid "197acb30-f866-5994-b98e-d507aa6edf54"))
+(label "GND"(at 182.8800 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "ba1a215e-8681-57bb-acc3-6367b5d8e25f"))
+(symbol(lib_id "Device:C")(at 176.5300 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "54a9d9b3-3bb6-54d0-af75-632ca26307d7")(property "Reference" "C20"(at 176.5300 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 176.5300 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 176.5300 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b9aaac22-b927-5aa1-9618-c82a6f718ed4"))(pin "2"(uuid "b364b312-ad64-54dc-941a-61f758200531"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C20")(unit 1)))))
+(wire(pts(xy 35.5600 85.0900)(xy 33.0200 85.0900))(stroke(width 0)(type default))(uuid "f79ed779-c6e1-5808-9499-59e9784958a9"))
+(label "VP"(at 33.0200 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "b2356fc0-6b17-5f1b-a24d-0d3987bb8ea5"))
+(wire(pts(xy 43.1800 85.0900)(xy 45.7200 85.0900))(stroke(width 0)(type default))(uuid "99c4f2eb-164b-5048-a350-c97bc415b0f6"))
+(label "VA"(at 45.7200 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "17fd2727-c030-5fd9-b391-4868437504d0"))
+(symbol(lib_id "Device:R")(at 39.3700 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "57c7c274-72a8-51a3-9ff1-643a3d909907")(property "Reference" "R1"(at 39.3700 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "22"(at 39.3700 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 39.3700 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "6cbb916e-792b-57a4-90fa-a5cb4458c16a"))(pin "2"(uuid "abebf0f1-1583-5433-b669-ee7db5ff5ae4"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R1")(unit 1)))))
+(wire(pts(xy 81.2800 85.0900)(xy 78.7400 85.0900))(stroke(width 0)(type default))(uuid "5b293705-47de-5536-a702-949ba99735e0"))
+(label "VA"(at 78.7400 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "36db2522-e94f-5304-866b-90c0a0aa0591"))
+(wire(pts(xy 88.9000 85.0900)(xy 91.4400 85.0900))(stroke(width 0)(type default))(uuid "5af6fdce-1b94-51dd-a294-f14b5df3a772"))
+(label "GND"(at 91.4400 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "318e89c9-95fe-526b-ad84-5f9b177ea08c"))
+(symbol(lib_id "Device:C_Polarized")(at 85.0900 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "eb88ec55-3f84-563b-bdf2-fe865f7b7052")(property "Reference" "C5"(at 85.0900 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "47u"(at 85.0900 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"(at 85.0900 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f27054ce-8c44-543a-9fff-9d28f4d24257"))(pin "2"(uuid "d7780d40-0629-5bf4-9763-365feff35be5"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C5")(unit 1)))))
+(wire(pts(xy 127.0000 85.0900)(xy 124.4600 85.0900))(stroke(width 0)(type default))(uuid "6a3ada44-d04d-5ed2-a0fd-4fcb36f8a098"))
+(label "VA"(at 124.4600 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "b003d8e8-ac4a-5e2a-9579-39a6d1a9f8e5"))
+(wire(pts(xy 134.6200 85.0900)(xy 137.1600 85.0900))(stroke(width 0)(type default))(uuid "c0603f2d-36e2-58e0-ba28-62ddd5abae73"))
+(label "VB"(at 137.1600 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "35a150bb-932f-5e64-92ab-7fa07a74c791"))
+(symbol(lib_id "Device:R")(at 130.8100 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "4c9aa9bb-0ca1-5b42-94a7-ebd5dbc5c935")(property "Reference" "R2"(at 130.8100 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 130.8100 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 130.8100 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b70a4900-4452-5144-a1ac-0984a143ea9d"))(pin "2"(uuid "a72a2fca-99ab-5e6e-96ce-8a3b20866bf0"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R2")(unit 1)))))
+(wire(pts(xy 172.7200 85.0900)(xy 170.1800 85.0900))(stroke(width 0)(type default))(uuid "d0dac67c-9540-550c-90d6-da62835c5faf"))
+(label "VB"(at 170.1800 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "1e718694-1a5c-5400-bdec-a7ce474cf1bf"))
+(wire(pts(xy 180.3400 85.0900)(xy 182.8800 85.0900))(stroke(width 0)(type default))(uuid "b8afdedd-c7fc-556b-9599-917dbf0a412e"))
+(label "GND"(at 182.8800 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "1e4e07eb-9964-56f2-8d59-d8495504232b"))
+(symbol(lib_id "Device:R")(at 176.5300 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "90880d8f-9487-5431-8010-3bde91fda342")(property "Reference" "R3"(at 176.5300 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 176.5300 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 176.5300 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b867790b-3681-54ad-a3c4-55f1652496ea"))(pin "2"(uuid "64c758b9-ed0e-52f8-8a1b-4b76798ac604"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R3")(unit 1)))))
+(wire(pts(xy 35.5600 107.9500)(xy 33.0200 107.9500))(stroke(width 0)(type default))(uuid "86d4f9db-e26b-52fb-89eb-4ed2a1657578"))
+(label "VB"(at 33.0200 107.9500 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "06ec37e4-0a9b-5a72-8200-01b3e98d3bc0"))
+(wire(pts(xy 43.1800 107.9500)(xy 45.7200 107.9500))(stroke(width 0)(type default))(uuid "4cd33168-6116-59ae-a0e8-08db1eb4890d"))
+(label "GND"(at 45.7200 107.9500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "eae44be5-87d8-5de3-93e2-ec454a036bc5"))
+(symbol(lib_id "Device:C_Polarized")(at 39.3700 107.9500 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "2baecd21-433b-5b04-8840-e67aab61ff95")(property "Reference" "C6"(at 39.3700 102.9500 90)(effects(font(size 1.2 1.2))))(property "Value" "47u"(at 39.3700 105.4900 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"(at 39.3700 108.0300 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "40514603-fc85-533b-84dc-7cac71aa9471"))(pin "2"(uuid "ef9cccdd-cff1-5f5a-9054-40a54d08cce8"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C6")(unit 1)))))
+(wire(pts(xy 82.5500 115.5700)(xy 82.5500 118.1100))(stroke(width 0)(type default))(uuid "00c3709a-3071-5469-87b8-991393053e3b"))
+(label "GND"(at 82.5500 118.1100 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "3ada78d2-1411-5191-a59a-24fb45a43063"))
+(wire(pts(xy 82.5500 100.3300)(xy 82.5500 97.7900))(stroke(width 0)(type default))(uuid "7421d295-ab1b-5c1e-be0d-2f9dd687b6e5"))
+(label "VA"(at 82.5500 97.7900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "4f9fbe0d-b58f-5020-868b-ee4e089a2222"))
+(symbol(lib_id "RIFFVORA:OPA2134")(at 85.0900 107.9500 0)(unit 3)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "8779baf4-2b44-5b6f-9978-eba2502209b4")(property "Reference" "U1"(at 92.0900 99.9500 0)(effects(font(size 1.2 1.2))))(property "Value" "OPA2134PA"(at 92.0900 102.4900 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_DIP:DIP-8_W7.62mm"(at 92.0900 105.0300 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "4"(uuid "08c0ce1b-2d0c-52c5-a4cd-f1ea6c029397"))(pin "8"(uuid "4ebb6faf-28f8-5efd-99bf-a77ef51e942e"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U1")(unit 3)))))
+(wire(pts(xy 128.2700 115.5700)(xy 128.2700 118.1100))(stroke(width 0)(type default))(uuid "45f01299-7eff-50e5-920e-59f08a2f76da"))
+(label "GND"(at 128.2700 118.1100 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "0d656534-0d82-5b0d-b6e5-c3ad38286f24"))
+(wire(pts(xy 128.2700 100.3300)(xy 128.2700 97.7900))(stroke(width 0)(type default))(uuid "d01aa563-d7ef-5b95-b1dc-99343a8ddb11"))
+(label "VA"(at 128.2700 97.7900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "3f37368e-3eab-5c72-9c7d-e5ae8211d4a1"))
+(symbol(lib_id "RIFFVORA:OPA2134")(at 130.8100 107.9500 0)(unit 3)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "648b20e4-86d3-5a24-b33d-57204e72b467")(property "Reference" "U2"(at 137.8100 99.9500 0)(effects(font(size 1.2 1.2))))(property "Value" "OPA2134PA"(at 137.8100 102.4900 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_DIP:DIP-8_W7.62mm"(at 137.8100 105.0300 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "4"(uuid "868ae55f-115e-5076-a97f-7f776dcd3d6b"))(pin "8"(uuid "cc43b1c0-3a55-506b-aecb-49c80df23aa4"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U2")(unit 3)))))
+(wire(pts(xy 172.7200 107.9500)(xy 170.1800 107.9500))(stroke(width 0)(type default))(uuid "ca11eaea-a6e1-5ab1-a69b-e82875906806"))
+(label "VA"(at 170.1800 107.9500 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "05197c7b-4afb-5f5e-b8ac-0baf15ba22a8"))
+(wire(pts(xy 180.3400 107.9500)(xy 182.8800 107.9500))(stroke(width 0)(type default))(uuid "0ade1f98-caf3-52ab-a321-0ff99f3d1f08"))
+(label "GND"(at 182.8800 107.9500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "462eb6c5-3f10-5972-a920-d03cf2972bbf"))
+(symbol(lib_id "Device:C")(at 176.5300 107.9500 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "79f89a96-eeeb-592f-8511-fb133ab462cc")(property "Reference" "C7"(at 176.5300 102.9500 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 176.5300 105.4900 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 176.5300 108.0300 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f40ef4c9-fddb-57cc-a99e-b8ceb7687526"))(pin "2"(uuid "41c0f3be-f198-5341-909d-ecb00ca6a3d3"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C7")(unit 1)))))
+(wire(pts(xy 35.5600 130.8100)(xy 33.0200 130.8100))(stroke(width 0)(type default))(uuid "511a643e-68db-55fb-93c0-3076147f7a6f"))
+(label "VA"(at 33.0200 130.8100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "41690d37-1106-5822-97cc-2602ac9acb54"))
+(wire(pts(xy 43.1800 130.8100)(xy 45.7200 130.8100))(stroke(width 0)(type default))(uuid "8b1d8b01-17b2-5915-80b1-31ce18e848f8"))
+(label "GND"(at 45.7200 130.8100 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "ae35d1fb-56f5-5e02-b268-c8507413668f"))
+(symbol(lib_id "Device:C")(at 39.3700 130.8100 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "d8b815a0-3448-5226-8e18-47bed24774b3")(property "Reference" "C8"(at 39.3700 125.8100 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 39.3700 128.3500 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 39.3700 130.8900 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "d11e9186-093f-5178-9762-e76b5d1d6a9b"))(pin "2"(uuid "94fc67c2-e7ac-5504-a3bc-1628b8ee19b7"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C8")(unit 1)))))
+(wire(pts(xy 85.0900 130.8100)(xy 85.0900 133.3500))(stroke(width 0)(type default))(uuid "2f3b5470-3c70-50f1-bbf3-9b8e94c0d8c1"))
+(label "GND"(at 85.0900 133.3500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "98ed4b4b-6fd4-5e9c-a7e8-c81c47b96e9e"))
+(symbol(lib_id "power:PWR_FLAG")(at 85.0900 130.8100 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "184f1da4-804c-52e0-8793-507a747fda46")(property "Reference" "#FLG01"(at 85.0900 125.8100 0)(hide yes)(effects(font(size 1.2 1.2))))(property "Value" "PWR_FLAG"(at 85.0900 128.3500 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 85.0900 130.8900 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "9c83afe6-dff9-59c1-864b-cb44a3527918"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "#FLG01")(unit 1)))))
+(wire(pts(xy 130.8100 130.8100)(xy 130.8100 133.3500))(stroke(width 0)(type default))(uuid "177c3570-e583-5396-8247-b2e3872a3baf"))
+(label "VP"(at 130.8100 133.3500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "f73195fb-370b-58c7-93fe-4884b3393ef3"))
+(symbol(lib_id "power:PWR_FLAG")(at 130.8100 130.8100 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "330e93e4-e256-5b64-87f4-86afafe14b21")(property "Reference" "#FLG02"(at 130.8100 125.8100 0)(hide yes)(effects(font(size 1.2 1.2))))(property "Value" "PWR_FLAG"(at 130.8100 128.3500 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 130.8100 130.8900 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "edc7ff71-d599-532f-93ec-4d55d340cd29"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "#FLG02")(unit 1)))))
+(wire(pts(xy 176.5300 130.8100)(xy 176.5300 133.3500))(stroke(width 0)(type default))(uuid "f04ea0e9-b276-53ed-a319-bc0e5616ec84"))
+(label "VA"(at 176.5300 133.3500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "7c4d4fea-55ba-59c7-b5e5-5997acb7cade"))
+(symbol(lib_id "power:PWR_FLAG")(at 176.5300 130.8100 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "9e8bd68d-8844-55c2-9be0-6dfdc2f85f59")(property "Reference" "#FLG03"(at 176.5300 125.8100 0)(hide yes)(effects(font(size 1.2 1.2))))(property "Value" "PWR_FLAG"(at 176.5300 128.3500 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 176.5300 130.8900 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "2222e9a3-9ae9-5320-a223-54d37ab3780c"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "#FLG03")(unit 1)))))
+(rectangle(start 15.0 14)(end 199.0 144)(stroke(width 0.32)(type default))(fill(type none))(uuid "824f63f4-4d5d-5a7d-8e13-5752596ee664"))
+(text "02    /    Drive input and soft clipping"(exclude_from_sim no)(at 18.0000 153.0000 0)(effects(font(size 2 2))(justify left))(uuid "2cd729d2-9b40-5e92-a02f-bb5c0aa17c15"))
+(text "BUF drives the noninverting stage. The diode pair compresses both half cycles."(exclude_from_sim no)(at 18.0000 159.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "0712fdb8-6137-50aa-a555-f75078a28574"))
+(wire(pts(xy 34.2900 170.1800)(xy 31.7500 170.1800))(stroke(width 0)(type default))(uuid "305d6b52-142a-5260-858c-489fc5197cb4"))
+(label "FX1"(at 31.7500 170.1800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a38dac94-ecdd-5669-848f-e88b801ebc26"))
+(wire(pts(xy 34.2900 172.7200)(xy 31.7500 172.7200))(stroke(width 0)(type default))(uuid "4dbea65a-e8bb-5993-a52c-8f5d0612b665"))
+(label "GND"(at 31.7500 172.7200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "86e51c29-c419-5ee2-8ca9-4d8bbb4582a0"))
+(wire(pts(xy 34.2900 175.2600)(xy 31.7500 175.2600))(stroke(width 0)(type default))(uuid "03b7142b-503d-524f-97eb-190589203e9d"))
+(label "RET1"(at 31.7500 175.2600 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "40569b8a-2ee7-58a3-bf44-04b4edd42681"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 39.3700 172.7200 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "d479ffca-2111-504d-b647-2a9428c3def4")(property "Reference" "J2"(at 39.3700 164.7200 0)(effects(font(size 1.2 1.2))))(property "Value" "DRIVE"(at 39.3700 167.2600 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 39.3700 169.8000 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "16286169-ddc8-5611-951c-b9aff4962de7"))(pin "2"(uuid "87ef1c10-58b9-5880-b587-8f2bb9aedd85"))(pin "3"(uuid "86b2db4b-a345-5520-8634-090208845281"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J2")(unit 1)))))
+(wire(pts(xy 81.2800 172.7200)(xy 78.7400 172.7200))(stroke(width 0)(type default))(uuid "d53a58ac-c281-5cbc-9f8f-c043dfad2b18"))
+(label "FX1"(at 78.7400 172.7200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "482f2187-77e1-5444-99a1-b3c52f42c9df"))
+(wire(pts(xy 88.9000 172.7200)(xy 91.4400 172.7200))(stroke(width 0)(type default))(uuid "ee7084b7-adc0-5887-83cc-eea32b0ebaf8"))
+(label "GND"(at 91.4400 172.7200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "6574e550-a2b0-5382-8e5f-908b3e75a93a"))
+(symbol(lib_id "Device:R")(at 85.0900 172.7200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "d262835c-9d08-5f31-abe9-1dad4e629bd5")(property "Reference" "R4"(at 85.0900 167.7200 90)(effects(font(size 1.2 1.2))))(property "Value" "2.2M"(at 85.0900 170.2600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 85.0900 172.8000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f690ee33-b813-5cd2-82c1-3e1e7929e84a"))(pin "2"(uuid "d97ca9c9-dd25-5253-bde9-20b1c33c85b7"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R4")(unit 1)))))
+(wire(pts(xy 127.0000 172.7200)(xy 124.4600 172.7200))(stroke(width 0)(type default))(uuid "03502646-3239-5c9b-b288-50d986f40e12"))
+(label "FX1"(at 124.4600 172.7200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "36ab7acc-1282-5e18-af95-b890684a7f47"))
+(wire(pts(xy 134.6200 172.7200)(xy 137.1600 172.7200))(stroke(width 0)(type default))(uuid "e14f54f0-ed7f-53d5-b931-a7a87615266c"))
+(label "RF"(at 137.1600 172.7200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "b631fe16-218b-565f-8933-d7dd2408aa39"))
+(symbol(lib_id "Device:C")(at 130.8100 172.7200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "3d8ed4a4-b7a1-5b42-a3b5-421479b5ec19")(property "Reference" "C9"(at 130.8100 167.7200 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 130.8100 170.2600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 130.8100 172.8000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "a08c2837-9de2-53bf-acbb-a98f1322c428"))(pin "2"(uuid "6d33c97e-9c6c-57f0-96af-7faea363f0fa"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C9")(unit 1)))))
+(wire(pts(xy 172.7200 172.7200)(xy 170.1800 172.7200))(stroke(width 0)(type default))(uuid "baea3a34-d0ca-52a5-a7ed-f1ec4d39fc43"))
+(label "RF"(at 170.1800 172.7200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a4b0dfc3-ad43-5025-b52f-4696d29abe4c"))
+(wire(pts(xy 180.3400 172.7200)(xy 182.8800 172.7200))(stroke(width 0)(type default))(uuid "204e64a4-fe7e-5569-b044-2c1eab6567d2"))
+(label "PICK"(at 182.8800 172.7200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "8c8e9815-bfb1-50de-8f3c-d4beb0d611d5"))
+(symbol(lib_id "Device:R")(at 176.5300 172.7200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "c8c77715-e875-5671-ac00-ce07ab892da9")(property "Reference" "R5"(at 176.5300 167.7200 90)(effects(font(size 1.2 1.2))))(property "Value" "1k"(at 176.5300 170.2600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 176.5300 172.8000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b8e95939-a986-5c8e-a025-b380a4e9cc55"))(pin "2"(uuid "984868ff-9d80-53b0-8732-a15c4f0b59cc"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R5")(unit 1)))))
+(wire(pts(xy 35.5600 195.5800)(xy 33.0200 195.5800))(stroke(width 0)(type default))(uuid "2b586a5d-ca85-50a0-8d90-93ee5b2508c9"))
+(label "PICK"(at 33.0200 195.5800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "4d812b01-2ebb-59e4-8d9c-9e32fb3c9150"))
+(wire(pts(xy 43.1800 195.5800)(xy 45.7200 195.5800))(stroke(width 0)(type default))(uuid "ebf4cd4b-9be0-5344-823b-de842bfb0824"))
+(label "VB"(at 45.7200 195.5800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "85c440c3-5ab8-5e47-ab1d-d591f40b12f1"))
+(symbol(lib_id "Device:R")(at 39.3700 195.5800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "ca8409eb-3365-59a2-b71d-2e0634554193")(property "Reference" "R6"(at 39.3700 190.5800 90)(effects(font(size 1.2 1.2))))(property "Value" "2.2M"(at 39.3700 193.1200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 39.3700 195.6600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "7211b4fd-8b82-5e5e-a0a5-a864adae0bb2"))(pin "2"(uuid "bca59017-70f7-5ef1-8714-3e32928b4a95"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R6")(unit 1)))))
+(wire(pts(xy 81.2800 195.5800)(xy 78.7400 195.5800))(stroke(width 0)(type default))(uuid "a38516eb-a2a0-5571-a8c2-78a1f9854193"))
+(label "PICK"(at 78.7400 195.5800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "9659f465-88c3-5ede-a8f3-1fca2fff0470"))
+(wire(pts(xy 88.9000 195.5800)(xy 91.4400 195.5800))(stroke(width 0)(type default))(uuid "40813bda-ace1-5c43-87f1-779f19a6b0bb"))
+(label "GND"(at 91.4400 195.5800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "83eb656c-0a1d-5954-8e95-efc9906e6fa1"))
+(symbol(lib_id "Device:C")(at 85.0900 195.5800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "5856c821-d3ba-550e-ac00-f3e7810cae08")(property "Reference" "C10"(at 85.0900 190.5800 90)(effects(font(size 1.2 1.2))))(property "Value" "100p"(at 85.0900 193.1200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 85.0900 195.6600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "2aa4163b-8612-5bf6-b3ff-b6d56aae73c7"))(pin "2"(uuid "449789a0-cb0f-5c05-897f-23d68f54d279"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C10")(unit 1)))))
+(wire(pts(xy 138.4300 195.5800)(xy 140.9700 195.5800))(stroke(width 0)(type default))(uuid "113a314b-ce3e-52ac-838c-8a1beb0e1168"))
+(label "BUF"(at 140.9700 195.5800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "c55284f3-05ec-5773-ab85-4e6603951de1"))
+(wire(pts(xy 123.1900 198.1200)(xy 120.6500 198.1200))(stroke(width 0)(type default))(uuid "83e79f0e-9868-5111-9746-7ace5aabad7c"))
+(label "BUF"(at 120.6500 198.1200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "766eefb0-10f4-5556-8d3a-1e765df70813"))
+(wire(pts(xy 123.1900 193.0400)(xy 120.6500 193.0400))(stroke(width 0)(type default))(uuid "5046bbc6-5791-54bc-aeb3-45af752bfbcd"))
+(label "PICK"(at 120.6500 193.0400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "d784b8b2-fc5b-50a9-9247-005c599f4d69"))
+(symbol(lib_id "RIFFVORA:OPA2134")(at 130.8100 195.5800 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "22b627c9-3a34-5a6b-a539-6b8a9a5bc198")(property "Reference" "U1"(at 130.8100 187.5800 0)(effects(font(size 1.2 1.2))))(property "Value" "OPA2134PA"(at 130.8100 190.1200 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_DIP:DIP-8_W7.62mm"(at 130.8100 192.6600 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "30d96323-c033-549c-a4a1-802802c5db9b"))(pin "2"(uuid "8f351eb6-7e5b-59a4-93ee-61d9009f1fc5"))(pin "3"(uuid "33036e0e-bb06-5d7a-9d8b-8f4b76e24e4e"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U1")(unit 1)))))
+(wire(pts(xy 168.9100 193.0400)(xy 166.3700 193.0400))(stroke(width 0)(type default))(uuid "1c471536-58fc-5bb2-b315-f8ec4810039e"))
+(label "BUF"(at 166.3700 193.0400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "ca4bf56c-8d86-591f-afc1-9fcee04e547e"))
+(wire(pts(xy 168.9100 198.1200)(xy 166.3700 198.1200))(stroke(width 0)(type default))(uuid "28383b18-3b2d-5783-8263-a6cbbc736597"))
+(label "INV"(at 166.3700 198.1200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "1f386dc4-10fe-5d84-a6a3-b8cb3dc1bfda"))
+(wire(pts(xy 184.1500 195.5800)(xy 186.6900 195.5800))(stroke(width 0)(type default))(uuid "01670db9-14dc-5eae-9313-b8ab2273c0b7"))
+(label "DRIVE"(at 186.6900 195.5800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "ccb2ff37-53e2-52f9-8030-f96e33181923"))
+(symbol(lib_id "RIFFVORA:OPA2134")(at 176.5300 195.5800 0)(unit 2)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "1044015e-81d3-525c-a79a-9712675960bb")(property "Reference" "U1"(at 176.5300 187.5800 0)(effects(font(size 1.2 1.2))))(property "Value" "OPA2134PA"(at 176.5300 190.1200 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_DIP:DIP-8_W7.62mm"(at 176.5300 192.6600 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "5"(uuid "2bca2a89-d224-53ca-ac20-8baca7d0369a"))(pin "6"(uuid "eb3f03cc-3fd9-5e09-9980-56dabd176970"))(pin "7"(uuid "c17dc210-36f0-55f6-82f1-ba57605a1ada"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U1")(unit 2)))))
+(wire(pts(xy 35.5600 218.4400)(xy 33.0200 218.4400))(stroke(width 0)(type default))(uuid "5a757958-f08a-5010-8bd5-dabe2ee89213"))
+(label "INV"(at 33.0200 218.4400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "71fb84d2-5dde-5c7d-9df4-1a81edaf75a5"))
+(wire(pts(xy 43.1800 218.4400)(xy 45.7200 218.4400))(stroke(width 0)(type default))(uuid "b4376df4-78b8-597f-9527-16e16e7dd672"))
+(label "HP"(at 45.7200 218.4400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "b7c39c3f-1aaa-5882-8471-81e7e9e430f9"))
+(symbol(lib_id "Device:R")(at 39.3700 218.4400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "8a8c1830-7e6b-5713-9d48-21ff8b9f893d")(property "Reference" "R7"(at 39.3700 213.4400 90)(effects(font(size 1.2 1.2))))(property "Value" "4.7k"(at 39.3700 215.9800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 39.3700 218.5200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b8cc6982-d9d3-5ba2-87fc-83daa12cef25"))(pin "2"(uuid "c7f45d0e-5cad-501f-a007-6e6e83aa632b"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R7")(unit 1)))))
+(wire(pts(xy 81.2800 218.4400)(xy 78.7400 218.4400))(stroke(width 0)(type default))(uuid "81428dc2-a277-555a-ad6b-66ae55f02900"))
+(label "HP"(at 78.7400 218.4400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "ca4fccc3-edd1-566f-8217-fbab92f78f14"))
+(wire(pts(xy 88.9000 218.4400)(xy 91.4400 218.4400))(stroke(width 0)(type default))(uuid "17787db0-452a-5bef-adc9-9270c01dd37b"))
+(label "GND"(at 91.4400 218.4400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "ad289ff3-fb60-53c7-9dcb-847ac8c787b7"))
+(symbol(lib_id "Device:C")(at 85.0900 218.4400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "84e4484f-3d21-56a4-96ea-8130baa73e9b")(property "Reference" "C11"(at 85.0900 213.4400 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 85.0900 215.9800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 85.0900 218.5200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "8a6641fc-8a55-532b-8a23-9de9cf1f7c12"))(pin "2"(uuid "96350db9-9d74-5919-a64f-ed8e6ec4ea84"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C11")(unit 1)))))
+(wire(pts(xy 127.0000 218.4400)(xy 124.4600 218.4400))(stroke(width 0)(type default))(uuid "04842372-83bd-580c-985a-2a82e66f5ec8"))
+(label "INV"(at 124.4600 218.4400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "838ecaf3-dad5-5a31-b895-1b34008ccb57"))
+(wire(pts(xy 134.6200 218.4400)(xy 137.1600 218.4400))(stroke(width 0)(type default))(uuid "63c1d30d-550e-5637-a705-07585a2bdd3f"))
+(label "GF"(at 137.1600 218.4400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "4144135f-545c-58cd-8d4b-1fbdf9cada08"))
+(symbol(lib_id "Device:R")(at 130.8100 218.4400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "fd4b9f7b-d20e-5586-8c7a-3ff86fcdc6e1")(property "Reference" "R8"(at 130.8100 213.4400 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 130.8100 215.9800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 130.8100 218.5200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "11288fb1-c4bb-5b16-80ab-241a95701428"))(pin "2"(uuid "402fd64a-96dc-5312-a612-9e691657804a"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R8")(unit 1)))))
+(wire(pts(xy 172.7200 218.4400)(xy 170.1800 218.4400))(stroke(width 0)(type default))(uuid "92fc5905-4498-5da8-924b-7508afdfc2e1"))
+(label "DRIVE"(at 170.1800 218.4400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "b706f3b8-f4d4-58cb-a289-80d9fc519d1f"))
+(wire(pts(xy 180.3400 218.4400)(xy 182.8800 218.4400))(stroke(width 0)(type default))(uuid "7bb59ab2-ada2-5dcd-926c-fcc7a41c6641"))
+(label "INV"(at 182.8800 218.4400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "bdb03dc4-0b70-5805-be44-4816c6f4ab95"))
+(symbol(lib_id "Device:C")(at 176.5300 218.4400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "e0090b5e-756c-51e5-904e-55a23802b2bc")(property "Reference" "C12"(at 176.5300 213.4400 90)(effects(font(size 1.2 1.2))))(property "Value" "100p"(at 176.5300 215.9800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 176.5300 218.5200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "7bb450bf-b978-555f-a30e-d93f6ab0be7a"))(pin "2"(uuid "26d87c21-3162-5897-bfe9-1f5a6e9a3c51"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C12")(unit 1)))))
+(wire(pts(xy 35.5600 242.5700)(xy 33.0200 242.5700))(stroke(width 0)(type default))(uuid "e209f09a-ced4-53aa-8f9b-8ed7f8b74893"))
+(label "DRIVE"(at 33.0200 242.5700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "e05f46db-ddae-550e-bd9c-4c3c14984fe1"))
+(wire(pts(xy 43.1800 242.5700)(xy 45.7200 242.5700))(stroke(width 0)(type default))(uuid "ec6723ed-0c92-5ae1-b48a-59e3dff9e117"))
+(label "INV"(at 45.7200 242.5700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "bc4ff2b2-d82f-5edd-8878-394fc6a7652b"))
+(symbol(lib_id "Device:D")(at 39.3700 242.5700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "59fec873-4075-509d-84c3-c3a63b2a18f7")(property "Reference" "D2"(at 39.3700 237.5700 0)(effects(font(size 1.2 1.2))))(property "Value" "1N4148"(at 39.3700 240.1100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"(at 39.3700 242.6500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f06f00d1-1d93-573c-9eab-ea042015aff2"))(pin "2"(uuid "ae15fb5a-1b3f-5394-9402-a5e9c8cb8921"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "D2")(unit 1)))))
+(wire(pts(xy 81.2800 242.5700)(xy 78.7400 242.5700))(stroke(width 0)(type default))(uuid "7885283e-edf4-5182-8058-605db3718616"))
+(label "INV"(at 78.7400 242.5700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "19c09b73-6801-5e0a-9dc1-de520c861418"))
+(wire(pts(xy 88.9000 242.5700)(xy 91.4400 242.5700))(stroke(width 0)(type default))(uuid "ff18c890-4d1d-5278-95c7-4e071abaa0a6"))
+(label "DRIVE"(at 91.4400 242.5700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "c39ac34d-d293-5aed-80fc-ec4fc2a5f5ad"))
+(symbol(lib_id "Device:D")(at 85.0900 242.5700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "dd8dc7c0-4a6b-51ef-9c7a-4e90bbd886d8")(property "Reference" "D3"(at 85.0900 237.5700 0)(effects(font(size 1.2 1.2))))(property "Value" "1N4148"(at 85.0900 240.1100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"(at 85.0900 242.6500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "bb5076e2-24c9-5b6d-a678-36e02192858d"))(pin "2"(uuid "faebd8a0-d41c-5d23-9996-edb5ec8e8fd0"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "D3")(unit 1)))))
+(wire(pts(xy 125.7300 240.0300)(xy 123.1900 240.0300))(stroke(width 0)(type default))(uuid "d5c9297c-10ee-58b8-a1e3-fea8a4caa0c8"))
+(label "GF"(at 123.1900 240.0300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "93aee100-e5b1-59ae-a07b-2f8bb91dbfeb"))
+(wire(pts(xy 125.7300 242.5700)(xy 123.1900 242.5700))(stroke(width 0)(type default))(uuid "f7664e7e-1888-5c98-8c5d-41f1e7148ee5"))
+(label "DRIVE"(at 123.1900 242.5700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "8b8edaac-7f83-5d4b-b3f4-76257bba9c81"))
+(wire(pts(xy 125.7300 245.1100)(xy 123.1900 245.1100))(stroke(width 0)(type default))(uuid "494bd1b4-dbdd-5e00-a745-cb0ceeace435"))
+(label "DRIVE"(at 123.1900 245.1100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "6b706911-c548-5c18-ba84-8bbf4a316f40"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 130.8100 242.5700 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "fff5f5ea-9057-557d-9373-9e928cd1cb4c")(property "Reference" "J5"(at 130.8100 234.5700 0)(effects(font(size 1.2 1.2))))(property "Value" "GAIN"(at 130.8100 237.1100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 130.8100 239.6500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "540fa4af-90a3-597a-bcce-a913657b7941"))(pin "2"(uuid "0002f34e-d958-5c7b-b0a8-ab357fd61cda"))(pin "3"(uuid "c6aa8316-3255-531d-9b15-ea4d7ab45072"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J5")(unit 1)))))
+(wire(pts(xy 176.5300 238.7600)(xy 176.5300 236.2200))(stroke(width 0)(type default))(uuid "013e32f6-69c4-5892-94b1-7ee2aa47b811"))
+(label "GF"(at 176.5300 236.2200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "bc3d58aa-2a22-5ead-aebb-dcf109c95963"))
+(wire(pts(xy 180.3400 242.5700)(xy 182.8800 242.5700))(stroke(width 0)(type default))(uuid "6ebe1406-01a5-5f86-af32-4bf7942b803f"))
+(label "DRIVE"(at 182.8800 242.5700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "68ddfd27-52a3-56ad-8906-04f1dfc58353"))
+(wire(pts(xy 176.5300 246.3800)(xy 176.5300 248.9200))(stroke(width 0)(type default))(uuid "c4077193-5064-5a99-a3e0-430a8b0d5a90"))
+(label "DRIVE"(at 176.5300 248.9200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "38f6068d-f2fd-5dc3-9b01-56a1f8389293"))
+(symbol(lib_id "Device:R_Potentiometer")(at 176.5300 242.5700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "1aef355a-25a1-57d1-9e1c-bf2382dd7933")(property "Reference" "RV1"(at 169.5300 234.5700 0)(effects(font(size 1.2 1.2))))(property "Value" "GAIN_A500k"(at 169.5300 237.1100 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 169.5300 239.6500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "de328a07-4ac6-5307-afe1-b9672d9b20ed"))(pin "2"(uuid "10750f40-18a5-5b22-9845-83297a58d53a"))(pin "3"(uuid "78d5d098-60c4-51c2-869a-a734c0d0e977"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "RV1")(unit 1)))))
+(rectangle(start 15.0 148)(end 199.0 255)(stroke(width 0.32)(type default))(fill(type none))(uuid "ae42e452-e373-5cbb-81dd-7e10dd9dd301"))
+(text "03    /    Tone and output level"(exclude_from_sim no)(at 18.0000 264.0000 0)(effects(font(size 2 2))(justify left))(uuid "c9e14e0f-be70-5dc0-92af-9bc9f3299fd3"))
+(text "Offboard controls connect to the matching three pad groups. Pin 2 is the wiper."(exclude_from_sim no)(at 18.0000 270.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "bd4dc916-9f8c-5451-a133-c87251237353"))
+(wire(pts(xy 35.5600 284.4800)(xy 33.0200 284.4800))(stroke(width 0)(type default))(uuid "34891857-d72e-55c9-8bd1-9560e459c43a"))
+(label "DRIVE"(at 33.0200 284.4800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "9c7e8b98-c3c2-5bf1-b450-ffd48a9cfa6b"))
+(wire(pts(xy 43.1800 284.4800)(xy 45.7200 284.4800))(stroke(width 0)(type default))(uuid "5a25a4c3-cf62-5954-bf4d-27ed66db193b"))
+(label "BLOCK"(at 45.7200 284.4800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "f2016c06-5b44-5c92-82fd-1e9696856b8e"))
+(symbol(lib_id "Device:C")(at 39.3700 284.4800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "e7df6b56-cb2b-5dd2-a0be-aec0063e14a3")(property "Reference" "C13"(at 39.3700 279.4800 90)(effects(font(size 1.2 1.2))))(property "Value" "1u"(at 39.3700 282.0200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 39.3700 284.5600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "ed4d01d8-a1eb-535f-885e-580bf6a51ece"))(pin "2"(uuid "3a590890-398e-512d-8f9e-809c3c17d683"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C13")(unit 1)))))
+(wire(pts(xy 81.2800 284.4800)(xy 78.7400 284.4800))(stroke(width 0)(type default))(uuid "ce23388d-8e0a-5b62-bd78-76d1bb9cbc1c"))
+(label "BLOCK"(at 78.7400 284.4800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "5c5f6ae8-3d9f-57c4-914a-6c0e05b055b6"))
+(wire(pts(xy 88.9000 284.4800)(xy 91.4400 284.4800))(stroke(width 0)(type default))(uuid "02afd4e8-aba1-5e30-a678-8de84f415fcc"))
+(label "DARK"(at 91.4400 284.4800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "60f30dde-5fc5-5723-a07a-15e5d37f1cb1"))
+(symbol(lib_id "Device:R")(at 85.0900 284.4800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "70bf47e6-aa60-5dad-8dd5-3133712a7b8a")(property "Reference" "R9"(at 85.0900 279.4800 90)(effects(font(size 1.2 1.2))))(property "Value" "2.2k"(at 85.0900 282.0200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 85.0900 284.5600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "eeab2c25-1f5b-5f0b-a2f7-ee066160a05b"))(pin "2"(uuid "e9535742-a131-5696-a73a-bd5586a3b0d1"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R9")(unit 1)))))
+(wire(pts(xy 125.7300 281.9400)(xy 123.1900 281.9400))(stroke(width 0)(type default))(uuid "6b2a1f7d-b486-547d-934e-f5af9dc20959"))
+(label "DARK"(at 123.1900 281.9400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "93575342-f683-5fec-b0a1-9efd9551db66"))
+(wire(pts(xy 125.7300 284.4800)(xy 123.1900 284.4800))(stroke(width 0)(type default))(uuid "67a1eabf-8d79-5a72-90a4-dbe7ce9a438c"))
+(label "DARK"(at 123.1900 284.4800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "51829957-e0d5-5260-9fcf-a7569dc88111"))
+(wire(pts(xy 125.7300 287.0200)(xy 123.1900 287.0200))(stroke(width 0)(type default))(uuid "1975867f-c92d-5815-a4fa-954081ea2b00"))
+(label "TONE"(at 123.1900 287.0200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "8e7052b8-ada2-5f40-9ee7-af03d71024a4"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 130.8100 284.4800 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "7accf55c-6e4e-57a2-8d71-615648a5c208")(property "Reference" "J6"(at 130.8100 276.4800 0)(effects(font(size 1.2 1.2))))(property "Value" "TONE"(at 130.8100 279.0200 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 130.8100 281.5600 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f80001e5-8a8a-5037-8491-76ef3cf43a35"))(pin "2"(uuid "fda94ea4-68e7-5a7a-8bdc-d88a02ca655b"))(pin "3"(uuid "d26cc30a-22b7-54d7-acf0-4d32de54fcfc"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J6")(unit 1)))))
+(wire(pts(xy 176.5300 280.6700)(xy 176.5300 278.1300))(stroke(width 0)(type default))(uuid "7d3f8953-adb1-516f-936e-ff9de73dbf75"))
+(label "DARK"(at 176.5300 278.1300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "c52e022a-52be-5f08-a8b1-64e50291255b"))
+(wire(pts(xy 180.3400 284.4800)(xy 182.8800 284.4800))(stroke(width 0)(type default))(uuid "2fe40330-2bd0-552e-94fd-f39b179f3a6e"))
+(label "DARK"(at 182.8800 284.4800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "bb6e83d0-445b-5b84-960b-7a5ac5da423a"))
+(wire(pts(xy 176.5300 288.2900)(xy 176.5300 290.8300))(stroke(width 0)(type default))(uuid "b997b775-be3f-5f9e-9b5d-e77bde5b43e1"))
+(label "TONE"(at 176.5300 290.8300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "03953c08-b723-5d29-abb2-859de8116386"))
+(symbol(lib_id "Device:R_Potentiometer")(at 176.5300 284.4800 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "c64c6f6f-0039-57b9-b8b5-427d9d320a3d")(property "Reference" "RV2"(at 169.5300 276.4800 0)(effects(font(size 1.2 1.2))))(property "Value" "TONE_B25k"(at 169.5300 279.0200 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 169.5300 281.5600 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f5e9efde-40de-542b-9f8c-9f9be5dcd48c"))(pin "2"(uuid "a19ca428-6b50-5ee0-8448-2d43c0e4e187"))(pin "3"(uuid "b5abd3af-8500-529e-9f28-0a796a7470e3"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "RV2")(unit 1)))))
+(wire(pts(xy 35.5600 307.3400)(xy 33.0200 307.3400))(stroke(width 0)(type default))(uuid "c0f44061-7cbc-532b-90b7-6b6a5d01840f"))
+(label "TONE"(at 33.0200 307.3400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "bece45a8-e500-59b7-b9f8-e6c949635ab7"))
+(wire(pts(xy 43.1800 307.3400)(xy 45.7200 307.3400))(stroke(width 0)(type default))(uuid "80249851-8cbc-570a-8e10-e43b53db970c"))
+(label "GND"(at 45.7200 307.3400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "c7e07196-52e6-5d61-90e6-3d6784cc0100"))
+(symbol(lib_id "Device:C")(at 39.3700 307.3400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "b18b77d7-5698-5cff-ae55-25d08920ad5f")(property "Reference" "C14"(at 39.3700 302.3400 90)(effects(font(size 1.2 1.2))))(property "Value" "10n"(at 39.3700 304.8800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 39.3700 307.4200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "a0e3e1ea-ae75-5c09-a0bd-f74a35ebe847"))(pin "2"(uuid "db1acead-151a-5810-b83c-3caade61b44f"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C14")(unit 1)))))
+(wire(pts(xy 80.0100 304.8000)(xy 77.4700 304.8000))(stroke(width 0)(type default))(uuid "3023626a-b81f-5bf6-8b18-4c26c2e02550"))
+(label "GND"(at 77.4700 304.8000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "ae1daa3e-49b5-5e69-836e-ac0a8e08010e"))
+(wire(pts(xy 80.0100 307.3400)(xy 77.4700 307.3400))(stroke(width 0)(type default))(uuid "5bc9ea8e-a1fc-5bd2-8924-72e8c1c329ca"))
+(label "VOL"(at 77.4700 307.3400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "04b9087c-919d-5b6e-811e-5f7a54d31dcd"))
+(wire(pts(xy 80.0100 309.8800)(xy 77.4700 309.8800))(stroke(width 0)(type default))(uuid "962ad6a1-ea28-5926-82b0-7eb08cc5aa79"))
+(label "TONE"(at 77.4700 309.8800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "8caef766-180c-5cc2-922c-60dc36a585e5"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 85.0900 307.3400 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "8b67a24d-6037-5502-962b-728f9c8a3690")(property "Reference" "J7"(at 85.0900 299.3400 0)(effects(font(size 1.2 1.2))))(property "Value" "LEVEL"(at 85.0900 301.8800 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 85.0900 304.4200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "38b2a246-48a7-59bb-b92a-d33fd76c6dbf"))(pin "2"(uuid "41cea7d1-a205-55b7-bc65-befc2008e53d"))(pin "3"(uuid "f32f771e-132b-5faf-83db-926ce959bce3"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J7")(unit 1)))))
+(wire(pts(xy 130.8100 303.5300)(xy 130.8100 300.9900))(stroke(width 0)(type default))(uuid "e6b0d219-5ccd-528b-954c-35547bdb5b53"))
+(label "GND"(at 130.8100 300.9900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "40cb20c3-dabd-5f63-a173-30efdc2dfb73"))
+(wire(pts(xy 134.6200 307.3400)(xy 137.1600 307.3400))(stroke(width 0)(type default))(uuid "63f46c72-e441-58b6-9d49-74a5adf32350"))
+(label "VOL"(at 137.1600 307.3400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "a4d700d4-a75b-5cd6-92a3-d37daa1477d6"))
+(wire(pts(xy 130.8100 311.1500)(xy 130.8100 313.6900))(stroke(width 0)(type default))(uuid "8fd24037-a202-594a-8c2e-16f06d60c4ef"))
+(label "TONE"(at 130.8100 313.6900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "68ef3e89-eff4-5ac4-8020-5a69cda7f448"))
+(symbol(lib_id "Device:R_Potentiometer")(at 130.8100 307.3400 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "d92ae189-144f-58ed-9c89-d5e3f4099f4a")(property "Reference" "RV3"(at 123.8100 299.3400 0)(effects(font(size 1.2 1.2))))(property "Value" "LEVEL_A100k"(at 123.8100 301.8800 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 123.8100 304.4200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "580c99b3-a03d-53b7-8076-79a41edce8b0"))(pin "2"(uuid "62ed04e2-db28-5fed-af19-0d29d9f7de54"))(pin "3"(uuid "d5c3bf0e-bc33-52f5-894e-42866572f828"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "RV3")(unit 1)))))
+(wire(pts(xy 172.7200 307.3400)(xy 170.1800 307.3400))(stroke(width 0)(type default))(uuid "fe6280ea-eefc-5b63-8013-49113510dd93"))
+(label "VOL"(at 170.1800 307.3400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "90d5ce8b-4328-5da3-85d6-4b357d12eda4"))
+(wire(pts(xy 180.3400 307.3400)(xy 182.8800 307.3400))(stroke(width 0)(type default))(uuid "d0c47cd2-ead3-519b-a55e-7df38e23e74b"))
+(label "RET1"(at 182.8800 307.3400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "0cd9c897-747b-5da0-95db-1268de48fa65"))
+(symbol(lib_id "Device:R")(at 176.5300 307.3400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "cec287e2-16ec-55ff-b009-aa90c86fbab7")(property "Reference" "R10"(at 176.5300 302.3400 90)(effects(font(size 1.2 1.2))))(property "Value" "1k"(at 176.5300 304.8800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 176.5300 307.4200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "c3086755-e6e2-5e90-9844-1dcd30af80d2"))(pin "2"(uuid "60c67b2b-f8c6-52da-9b0b-e53d83279325"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R10")(unit 1)))))
+(wire(pts(xy 35.5600 330.2000)(xy 33.0200 330.2000))(stroke(width 0)(type default))(uuid "b90d2054-9893-52df-ba7e-3bf396b1b78f"))
+(label "RET1"(at 33.0200 330.2000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "c12c2928-1d83-5d09-96e5-40c3f4834e4b"))
+(wire(pts(xy 43.1800 330.2000)(xy 45.7200 330.2000))(stroke(width 0)(type default))(uuid "596597c8-c949-5f8a-9e03-858dd0319994"))
+(label "GND"(at 45.7200 330.2000 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "1390c143-f020-58e1-95e6-f0cffe807d7d"))
+(symbol(lib_id "Device:R")(at 39.3700 330.2000 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "826058ce-313d-5dc5-81b6-0a1b652e4e2e")(property "Reference" "R11"(at 39.3700 325.2000 90)(effects(font(size 1.2 1.2))))(property "Value" "1M"(at 39.3700 327.7400 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 39.3700 330.2800 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "0251f40c-dc1f-5f3e-be94-954bc9be5881"))(pin "2"(uuid "5b6a6670-7380-51cd-9195-8a00211428fc"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R11")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 39.3700 353.0600 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "720a29b6-0d62-5f97-bf8d-e92d9d3b79a4")(property "Reference" "H1"(at 39.3700 348.0600 0)(effects(font(size 1.2 1.2))))(property "Value" "M3"(at 39.3700 350.6000 0)(effects(font(size 1.2 1.2))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"(at 39.3700 353.1400 0)(hide yes)(effects(font(size 1.2 1.2))))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "H1")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 85.0900 353.0600 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "b4541ebb-9b7f-5292-8dc0-8f96439fdf2d")(property "Reference" "H2"(at 85.0900 348.0600 0)(effects(font(size 1.2 1.2))))(property "Value" "M3"(at 85.0900 350.6000 0)(effects(font(size 1.2 1.2))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"(at 85.0900 353.1400 0)(hide yes)(effects(font(size 1.2 1.2))))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "H2")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 130.8100 353.0600 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "49975432-c508-50b3-9081-81d37ea75c82")(property "Reference" "H3"(at 130.8100 348.0600 0)(effects(font(size 1.2 1.2))))(property "Value" "M3"(at 130.8100 350.6000 0)(effects(font(size 1.2 1.2))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"(at 130.8100 353.1400 0)(hide yes)(effects(font(size 1.2 1.2))))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "H3")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 176.5300 353.0600 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "f198e679-251a-57c5-84e4-3c1686d3ce89")(property "Reference" "H4"(at 176.5300 348.0600 0)(effects(font(size 1.2 1.2))))(property "Value" "M3"(at 176.5300 350.6000 0)(effects(font(size 1.2 1.2))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"(at 176.5300 353.1400 0)(hide yes)(effects(font(size 1.2 1.2))))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "H4")(unit 1)))))
+(rectangle(start 15.0 259)(end 199.0 366)(stroke(width 0.32)(type default))(fill(type none))(uuid "07e0dca7-f3f6-5e7d-8ac9-9a69cf3a3cfa"))
+(text "04    /    Delay input and send"(exclude_from_sim no)(at 208.5000 19.0000 0)(effects(font(size 2 2))(justify left))(uuid "b41d2983-4943-5c3d-9599-27f4b49ea605"))
+(text "DRY stays analog. The send and repeat return sum at node A."(exclude_from_sim no)(at 208.5000 25.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "21b4cfee-635a-515f-a111-55f16f308423"))
+(wire(pts(xy 224.7900 36.8300)(xy 222.2500 36.8300))(stroke(width 0)(type default))(uuid "b18f62cb-704f-5ac8-9a25-b7b8c2bb7764"))
+(label "FX2"(at 222.2500 36.8300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "ff664e08-1729-54fe-851d-47c1d7a8ec0d"))
+(wire(pts(xy 224.7900 39.3700)(xy 222.2500 39.3700))(stroke(width 0)(type default))(uuid "1705e584-a64c-54ce-ba1c-d89624c0b2e9"))
+(label "GND"(at 222.2500 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "eed7eaaa-6726-5553-a979-364f9af6ba14"))
+(wire(pts(xy 224.7900 41.9100)(xy 222.2500 41.9100))(stroke(width 0)(type default))(uuid "cda82582-a41a-5ee6-b36e-add1211fbcf2"))
+(label "RET2"(at 222.2500 41.9100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "65472066-617a-5798-bf33-ce3faae9d53d"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 229.8700 39.3700 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "d94ca2e5-18f8-5bd9-80de-bacfa64171d8")(property "Reference" "J3"(at 229.8700 31.3700 0)(effects(font(size 1.2 1.2))))(property "Value" "ECHO"(at 229.8700 33.9100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 229.8700 36.4500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "bb8b5866-c933-5c7b-a578-84a290042f95"))(pin "2"(uuid "804e474c-b803-5670-9286-3f5964733e14"))(pin "3"(uuid "1d5b37cc-2020-5b64-a5f6-bcc7ae16c6f8"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J3")(unit 1)))))
+(wire(pts(xy 271.7800 39.3700)(xy 269.2400 39.3700))(stroke(width 0)(type default))(uuid "04e0f288-0913-588b-acb3-abde382733bd"))
+(label "FX2"(at 269.2400 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "f9f809b4-e953-5458-a5de-8c42ae6c2e28"))
+(wire(pts(xy 279.4000 39.3700)(xy 281.9400 39.3700))(stroke(width 0)(type default))(uuid "72bf6aca-35a3-526e-b431-2410f38a3351"))
+(label "GND"(at 281.9400 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "365bc345-0f43-5f38-aa9f-d6888041a448"))
+(symbol(lib_id "Device:R")(at 275.5900 39.3700 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "894f533d-76f2-527e-a032-f670799f0982")(property "Reference" "R12"(at 275.5900 34.3700 90)(effects(font(size 1.2 1.2))))(property "Value" "2.2M"(at 275.5900 36.9100 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 275.5900 39.4500 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "9403162d-574d-57ce-96c8-0087f08706c7"))(pin "2"(uuid "07f662cd-c74e-5363-8fa2-fc7ce1c9bbd2"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R12")(unit 1)))))
+(wire(pts(xy 317.5000 39.3700)(xy 314.9600 39.3700))(stroke(width 0)(type default))(uuid "4d776809-adbb-5d53-a803-8bf9a5a53ef7"))
+(label "FX2"(at 314.9600 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "ce0cb072-4fcb-5590-a6fc-29c0f81c930a"))
+(wire(pts(xy 325.1200 39.3700)(xy 327.6600 39.3700))(stroke(width 0)(type default))(uuid "2b72e773-5014-5d8d-8370-49488e547e4c"))
+(label "RFIN"(at 327.6600 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "8044afa7-a4b1-5232-b47e-c4dd9c90a1d7"))
+(symbol(lib_id "Device:C")(at 321.3100 39.3700 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "8d231d3d-32a0-559c-89be-23225c5ad00f")(property "Reference" "C15"(at 321.3100 34.3700 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 321.3100 36.9100 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 321.3100 39.4500 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "3618a838-6542-52f8-86ac-e1cf4d270797"))(pin "2"(uuid "6b7816d1-c986-5e47-8cc2-1929df94f9a1"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C15")(unit 1)))))
+(wire(pts(xy 363.2200 39.3700)(xy 360.6800 39.3700))(stroke(width 0)(type default))(uuid "666b7bbb-2f32-5873-a11d-5abe48c75395"))
+(label "RFIN"(at 360.6800 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "48221edf-e082-5c1e-a0e8-4982b36cf4f7"))
+(wire(pts(xy 370.8400 39.3700)(xy 373.3800 39.3700))(stroke(width 0)(type default))(uuid "bcd80ba9-c4fc-5c17-b66a-607ad99a3ec0"))
+(label "DIN"(at 373.3800 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "80ed3e2f-963b-5506-9ae7-fb883329bec2"))
+(symbol(lib_id "Device:R")(at 367.0300 39.3700 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "665ef79c-e391-5177-b6e1-88f45d30ba1e")(property "Reference" "R13"(at 367.0300 34.3700 90)(effects(font(size 1.2 1.2))))(property "Value" "1k"(at 367.0300 36.9100 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 367.0300 39.4500 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "efd4ec57-1a13-58d1-8e5a-f6e77b055c0f"))(pin "2"(uuid "edcfe38f-0cf9-5cc1-99c3-d94ce7a5a3ab"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R13")(unit 1)))))
+(wire(pts(xy 226.0600 62.2300)(xy 223.5200 62.2300))(stroke(width 0)(type default))(uuid "05efa06e-d54d-53f8-bfbf-5d4320349558"))
+(label "DIN"(at 223.5200 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "74ce7668-540e-5352-8797-3e00f9a34efa"))
+(wire(pts(xy 233.6800 62.2300)(xy 236.2200 62.2300))(stroke(width 0)(type default))(uuid "8a4a4b76-7a03-548c-94e3-837d82d39201"))
+(label "VB"(at 236.2200 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "3e7d6446-ddea-5739-839f-68b3374e0a19"))
+(symbol(lib_id "Device:R")(at 229.8700 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "ff61155b-17a2-557d-95b6-c35c964335db")(property "Reference" "R14"(at 229.8700 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "2.2M"(at 229.8700 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 229.8700 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "cf82af17-e103-5521-b71b-f69dc7114af4"))(pin "2"(uuid "4c1af45a-ba38-5b81-b533-096b6bc6dace"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R14")(unit 1)))))
+(wire(pts(xy 271.7800 62.2300)(xy 269.2400 62.2300))(stroke(width 0)(type default))(uuid "c1208901-b2c4-52d3-bb80-f2e5034639df"))
+(label "DIN"(at 269.2400 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "43ab9c9d-12ad-5145-9c71-40c003df8366"))
+(wire(pts(xy 279.4000 62.2300)(xy 281.9400 62.2300))(stroke(width 0)(type default))(uuid "a6b181a9-88e3-586e-887c-dcb7b10df9ca"))
+(label "GND"(at 281.9400 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "4e7d6dd2-a830-5adc-9fde-57f155daa7cb"))
+(symbol(lib_id "Device:C")(at 275.5900 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "3b089d00-74a2-54f1-af9d-8d67a3ec4d85")(property "Reference" "C16"(at 275.5900 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "100p"(at 275.5900 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 275.5900 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b5578d12-4177-52a8-8a8b-63f2ab22cab6"))(pin "2"(uuid "35261e37-b9f5-583e-8704-6e785d0549c6"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C16")(unit 1)))))
+(wire(pts(xy 328.9300 62.2300)(xy 331.4700 62.2300))(stroke(width 0)(type default))(uuid "f2cd5a38-19bb-560c-852c-c3f3550f641e"))
+(label "DRY"(at 331.4700 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "0a77ed6a-e172-5501-8acd-c337d75f4f08"))
+(wire(pts(xy 313.6900 64.7700)(xy 311.1500 64.7700))(stroke(width 0)(type default))(uuid "7cb61674-a1cd-53c6-8a16-f67f7c60c11c"))
+(label "DRY"(at 311.1500 64.7700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a3db58fd-af79-5ee2-a3cc-af3780509ff1"))
+(wire(pts(xy 313.6900 59.6900)(xy 311.1500 59.6900))(stroke(width 0)(type default))(uuid "b6b8d120-0d68-5af4-8b22-87233804cff9"))
+(label "DIN"(at 311.1500 59.6900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "411cfa66-0417-5285-a816-bbc5e55a6e73"))
+(symbol(lib_id "RIFFVORA:OPA2134")(at 321.3100 62.2300 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "c3db0ced-4290-5438-b17f-fdee9be3631c")(property "Reference" "U2"(at 321.3100 54.2300 0)(effects(font(size 1.2 1.2))))(property "Value" "OPA2134PA"(at 321.3100 56.7700 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_DIP:DIP-8_W7.62mm"(at 321.3100 59.3100 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "25b24e28-2e83-5c81-a04f-1d690ad1499c"))(pin "2"(uuid "f43d45fb-cc1e-56bd-b3c2-4709045b3d0e"))(pin "3"(uuid "937a0661-e8c7-53c5-9ca4-ed901603f5bd"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U2")(unit 1)))))
+(wire(pts(xy 363.2200 62.2300)(xy 360.6800 62.2300))(stroke(width 0)(type default))(uuid "3166d20f-be02-5de2-b82e-89b0c961bf6a"))
+(label "DRY"(at 360.6800 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "466bcbee-dbdd-5343-9de5-55574b2f5fdb"))
+(wire(pts(xy 370.8400 62.2300)(xy 373.3800 62.2300))(stroke(width 0)(type default))(uuid "5c860722-c3b2-55bd-bfaa-971350d14b56"))
+(label "ACIN"(at 373.3800 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "f226a753-726e-538a-9ae3-886026d361db"))
+(symbol(lib_id "Device:C")(at 367.0300 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "97402817-8e7e-5679-8148-b91e09c2bd19")(property "Reference" "C17"(at 367.0300 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "1u"(at 367.0300 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 367.0300 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "c3b801be-5fb8-5919-a1e1-c639d1abc72d"))(pin "2"(uuid "23852001-a382-5518-b1fc-fd004de2b10c"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C17")(unit 1)))))
+(wire(pts(xy 226.0600 85.0900)(xy 223.5200 85.0900))(stroke(width 0)(type default))(uuid "95d4a077-f45e-57c1-9138-66707e26471c"))
+(label "ACIN"(at 223.5200 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "061f1002-0f71-5438-be8b-c059acbbe1cc"))
+(wire(pts(xy 233.6800 85.0900)(xy 236.2200 85.0900))(stroke(width 0)(type default))(uuid "fd4094ee-6f6f-5c48-a7e0-ecad3745f9c5"))
+(label "A"(at 236.2200 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "3856ad5e-625c-55ed-a060-c8b5e0b4ecb0"))
+(symbol(lib_id "Device:R")(at 229.8700 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "5f6c94e8-2b2c-566c-8467-02ba5f4fec5f")(property "Reference" "R15"(at 229.8700 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "22k"(at 229.8700 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 229.8700 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "7a8eeddd-46ce-5009-9794-fe5bb570e5db"))(pin "2"(uuid "f20d23cf-9fd9-5912-a5c1-b07a26adf8d6"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R15")(unit 1)))))
+(wire(pts(xy 271.7800 85.0900)(xy 269.2400 85.0900))(stroke(width 0)(type default))(uuid "b6910602-ac67-509f-b5d4-6a49f0d76d7d"))
+(label "A"(at 269.2400 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a8164c2b-8bae-5944-bfd1-3954710e47fd"))
+(wire(pts(xy 279.4000 85.0900)(xy 281.9400 85.0900))(stroke(width 0)(type default))(uuid "82b5ac77-9456-5acb-8ee6-1cee72701765"))
+(label "LP1"(at 281.9400 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "25c56daa-7511-5314-b472-e7e77d178f11"))
+(symbol(lib_id "Device:R")(at 275.5900 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "38aa6ffe-2875-59ea-9f28-dafd1506ca13")(property "Reference" "R16"(at 275.5900 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 275.5900 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 275.5900 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "735ca77b-f48b-5996-876b-72b6426ce4cc"))(pin "2"(uuid "1058fdc0-e030-5183-9d89-55594c8c9709"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R16")(unit 1)))))
+(wire(pts(xy 317.5000 85.0900)(xy 314.9600 85.0900))(stroke(width 0)(type default))(uuid "12627bad-a5bb-5401-9977-932780f1f0b2"))
+(label "PRE"(at 314.9600 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "d9e38860-2e6d-550c-919e-a8589cd1241f"))
+(wire(pts(xy 325.1200 85.0900)(xy 327.6600 85.0900))(stroke(width 0)(type default))(uuid "42210493-4dcf-58e5-ae18-80b1743d341f"))
+(label "A"(at 327.6600 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "129aa0b1-371a-5cd1-aa8d-e55764328be5"))
+(symbol(lib_id "Device:R")(at 321.3100 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "15c7a503-e9cc-5f9f-9250-e64a1afadf6a")(property "Reference" "R17"(at 321.3100 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 321.3100 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 321.3100 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "6f8533b0-bb67-513f-bd2b-ec20aca50e2b"))(pin "2"(uuid "4af8590e-e34d-5e27-82b2-ddc51a966301"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R17")(unit 1)))))
+(wire(pts(xy 363.2200 85.0900)(xy 360.6800 85.0900))(stroke(width 0)(type default))(uuid "02233ee3-672f-574b-b6aa-4cfb2469c6db"))
+(label "A"(at 360.6800 85.0900 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "0bdf8b28-d745-5a74-856e-5a1138bece3e"))
+(wire(pts(xy 370.8400 85.0900)(xy 373.3800 85.0900))(stroke(width 0)(type default))(uuid "9b5e3481-228c-5b01-9e2c-a614369170ec"))
+(label "GND"(at 373.3800 85.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "93d45156-cc61-545b-ad52-a6ece910e32f"))
+(symbol(lib_id "Device:C")(at 367.0300 85.0900 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "52ecd589-2534-5cd9-8fe9-93f96583dc67")(property "Reference" "C18"(at 367.0300 80.0900 90)(effects(font(size 1.2 1.2))))(property "Value" "5.6n"(at 367.0300 82.6300 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 367.0300 85.1700 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "a79e2f45-2695-5bd3-9953-a625105ba35f"))(pin "2"(uuid "9a81b13e-dc83-545a-a4ad-9a3940ae6dab"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C18")(unit 1)))))
+(wire(pts(xy 226.0600 107.9500)(xy 223.5200 107.9500))(stroke(width 0)(type default))(uuid "401f0970-2705-5bdb-be59-27d2eb75e0c4"))
+(label "PRE"(at 223.5200 107.9500 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "490446ef-c7d2-5472-a03e-c4e0c8ed45f3"))
+(wire(pts(xy 233.6800 107.9500)(xy 236.2200 107.9500))(stroke(width 0)(type default))(uuid "d3c489d9-28e9-5d86-a497-49d0d8badca6"))
+(label "LP1"(at 236.2200 107.9500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "510db10e-bf40-53f3-87dd-d5da3a405cf3"))
+(symbol(lib_id "Device:C")(at 229.8700 107.9500 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "afd72b8e-f7c7-5c88-bfcb-900bf46b7055")(property "Reference" "C19"(at 229.8700 102.9500 90)(effects(font(size 1.2 1.2))))(property "Value" "1n"(at 229.8700 105.4900 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 229.8700 108.0300 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "28b00080-f1b3-5e44-8141-6bff30085f41"))(pin "2"(uuid "7c664e5a-3892-53b4-aac5-86583368dfb8"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C19")(unit 1)))))
+(wire(pts(xy 271.7800 107.9500)(xy 269.2400 107.9500))(stroke(width 0)(type default))(uuid "e15aa3c3-1d4c-52b5-ba8f-87eb4202c1a9"))
+(label "FB"(at 269.2400 107.9500 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "f3699ff7-4d9e-51a6-ba5a-8705b77cd4e2"))
+(wire(pts(xy 279.4000 107.9500)(xy 281.9400 107.9500))(stroke(width 0)(type default))(uuid "a2e31313-db3f-535e-b54e-8228a444aaee"))
+(label "A"(at 281.9400 107.9500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "925a5251-91ad-577e-803d-5b873dda5ae5"))
+(symbol(lib_id "Device:R")(at 275.5900 107.9500 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "8eb8d82d-57e7-5fa4-a5fd-e8eea49152d9")(property "Reference" "R23"(at 275.5900 102.9500 90)(effects(font(size 1.2 1.2))))(property "Value" "13k"(at 275.5900 105.4900 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 275.5900 108.0300 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b9001d4c-39dd-5528-9722-82654879d0b9"))(pin "2"(uuid "0bf737a0-d4cf-5953-ae98-2f6c6ecacec6"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R23")(unit 1)))))
+(wire(pts(xy 317.5000 107.9500)(xy 314.9600 107.9500))(stroke(width 0)(type default))(uuid "80c8f188-c31c-58c5-a5f8-cff2ff7985dc"))
+(label "REPEAT"(at 314.9600 107.9500 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "3481defd-c63f-5c1b-9520-cf956658869d"))
+(wire(pts(xy 325.1200 107.9500)(xy 327.6600 107.9500))(stroke(width 0)(type default))(uuid "cb4c3881-55b8-5a63-8874-65e3b993ee95"))
+(label "FB"(at 327.6600 107.9500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "ca65cc3e-6708-5746-bdcd-ad6a5d699979"))
+(symbol(lib_id "Device:C")(at 321.3100 107.9500 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "68a5c545-8819-51f2-a6aa-4b6cd7180af6")(property "Reference" "C29"(at 321.3100 102.9500 90)(effects(font(size 1.2 1.2))))(property "Value" "1u"(at 321.3100 105.4900 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 321.3100 108.0300 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "5b0ffb95-e0c4-590e-b6f8-5c48c710d85d"))(pin "2"(uuid "c47734a0-7a84-51fe-8ff1-cb1e083f1837"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C29")(unit 1)))))
+(rectangle(start 205.5 14)(end 389.5 121)(stroke(width 0.32)(type default))(fill(type none))(uuid "534483a1-1cc2-5f8f-bd31-97ee1af8e7e3"))
+(text "05    /    Converter and timing"(exclude_from_sim no)(at 208.5000 130.0000 0)(effects(font(size 2 2))(justify left))(uuid "80aa35ea-ad95-5fe7-87d8-917c7f83991b"))
+(text "Leave clock pin 5 open. Join both ground pins locally. REF is separate from VB."(exclude_from_sim no)(at 208.5000 136.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "34dc3356-3cf3-5c9f-a350-bfe813b2e7f9"))
+(wire(pts(xy 317.5000 149.8600)(xy 314.9600 149.8600))(stroke(width 0)(type default))(uuid "bdf919c8-2cb5-5de3-86a3-dc87d7bbf8fa"))
+(label "REF"(at 314.9600 149.8600 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "1d371830-11f2-5c2f-94ea-ef31149d9934"))
+(wire(pts(xy 325.1200 149.8600)(xy 327.6600 149.8600))(stroke(width 0)(type default))(uuid "b2a392b9-71ff-56de-b903-f9d7db445821"))
+(label "GND"(at 327.6600 149.8600 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "534f88b9-faea-50a5-b2d5-f105f0cfb6c1"))
+(symbol(lib_id "Device:C_Polarized")(at 321.3100 149.8600 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "b13b52ce-3ba3-58fb-a1be-0671ad47d2c2")(property "Reference" "C21"(at 321.3100 144.8600 90)(effects(font(size 1.2 1.2))))(property "Value" "47u"(at 321.3100 147.4000 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"(at 321.3100 149.9400 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "821dee69-1466-543c-9539-750de240b1c0"))(pin "2"(uuid "aaa8a027-c1a2-5c23-9ad4-cb19e807300a"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C21")(unit 1)))))
+(wire(pts(xy 363.2200 149.8600)(xy 360.6800 149.8600))(stroke(width 0)(type default))(uuid "cf825787-201d-5ff4-af33-eae71b878a9d"))
+(label "CC1"(at 360.6800 149.8600 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "edbee938-3462-51a8-a5f4-78ac8e281895"))
+(wire(pts(xy 370.8400 149.8600)(xy 373.3800 149.8600))(stroke(width 0)(type default))(uuid "c6cadf4d-eb2c-5ef1-b027-388138c7eeee"))
+(label "GND"(at 373.3800 149.8600 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "9d9c0e38-c33c-554d-9fa5-4e5e99f59940"))
+(symbol(lib_id "Device:C")(at 367.0300 149.8600 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "4ce4bbd5-e097-5d86-8aa7-3ab3516dbc12")(property "Reference" "C22"(at 367.0300 144.8600 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 367.0300 147.4000 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 367.0300 149.9400 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "0dddcf0f-421c-5fbb-b5bb-0605e590b7ee"))(pin "2"(uuid "a03702bc-4517-51df-b6e0-de35fcbdf771"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C22")(unit 1)))))
+(wire(pts(xy 217.1700 160.0200)(xy 214.6300 160.0200))(stroke(width 0)(type default))(uuid "31858213-6e42-549e-8c35-8214cc4fa235"))
+(label "V5"(at 214.6300 160.0200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "80f3b74d-9bca-5737-a626-f23233023c5c"))
+(wire(pts(xy 217.1700 162.5600)(xy 214.6300 162.5600))(stroke(width 0)(type default))(uuid "179e5c8a-ff52-5175-a569-d5de6fefca5c"))
+(label "REF"(at 214.6300 162.5600 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "b22cf7f0-a27d-5fe4-9b78-e154e1ca3630"))
+(wire(pts(xy 217.1700 167.6400)(xy 214.6300 167.6400))(stroke(width 0)(type default))(uuid "fc302c20-e452-5028-ab34-f4e18ee7b3fa"))
+(label "GND"(at 214.6300 167.6400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "2f28cd04-6e29-50b4-9466-1fc70a5c692b"))
+(wire(pts(xy 217.1700 170.1800)(xy 214.6300 170.1800))(stroke(width 0)(type default))(uuid "dc4aff0c-70b4-5e5a-8c7d-d3393ec50557"))
+(label "GND"(at 214.6300 170.1800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "6f976a80-e020-5108-88c3-a83b73011e23"))
+(no_connect(at 217.1700 175.2600)(uuid "c3867459-014a-5d58-a896-2a347e2dbc0b"))
+(wire(pts(xy 217.1700 177.8000)(xy 214.6300 177.8000))(stroke(width 0)(type default))(uuid "5741dee8-4b7a-5ba3-a75d-6f07a04b7999"))
+(label "VCO"(at 214.6300 177.8000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "12efad80-0f23-5c9e-ab22-95b6c4b46f86"))
+(wire(pts(xy 217.1700 182.8800)(xy 214.6300 182.8800))(stroke(width 0)(type default))(uuid "e2355d97-53ae-5006-8c83-6ce23ee22510"))
+(label "CC1"(at 214.6300 182.8800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "d74b7e9a-01e7-53f3-a48d-166368f217f9"))
+(wire(pts(xy 217.1700 185.4200)(xy 214.6300 185.4200))(stroke(width 0)(type default))(uuid "35b24103-9674-5595-8e2a-44b588a6c0da"))
+(label "CC0"(at 214.6300 185.4200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "66a990f9-63f2-507a-98c3-58398019033c"))
+(wire(pts(xy 242.5700 185.4200)(xy 245.1100 185.4200))(stroke(width 0)(type default))(uuid "bf014984-374f-5e93-b87d-d6945f3c9364"))
+(label "M9"(at 245.1100 185.4200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "34fdf89e-52e6-5b8c-beb4-806c64cca966"))
+(wire(pts(xy 242.5700 182.8800)(xy 245.1100 182.8800))(stroke(width 0)(type default))(uuid "9c967223-f88b-5c55-a816-fefd80a051ee"))
+(label "M10"(at 245.1100 182.8800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "bd501f11-0ed1-5920-a801-088b04979835"))
+(wire(pts(xy 242.5700 177.8000)(xy 245.1100 177.8000))(stroke(width 0)(type default))(uuid "34d0a9d4-45ce-5e87-9c16-1ebe0ee66f34"))
+(label "M11"(at 245.1100 177.8000 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "67e1a008-9900-59fa-9438-4c86f9c1212a"))
+(wire(pts(xy 242.5700 175.2600)(xy 245.1100 175.2600))(stroke(width 0)(type default))(uuid "0112b6c7-635e-5d3d-9d7c-9ea732816d0b"))
+(label "DAC"(at 245.1100 175.2600 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "b024b6cf-e96a-556d-be0b-a5a367ca1308"))
+(wire(pts(xy 242.5700 170.1800)(xy 245.1100 170.1800))(stroke(width 0)(type default))(uuid "467d834b-263c-5ffd-a1a9-befa222c9951"))
+(label "LP2"(at 245.1100 170.1800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "bc135b33-05e4-52f9-a44e-76883bec2bc4"))
+(wire(pts(xy 242.5700 167.6400)(xy 245.1100 167.6400))(stroke(width 0)(type default))(uuid "efcc5ba6-e47f-5ff0-aaf5-3f54efa5b9a4"))
+(label "WET"(at 245.1100 167.6400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "40a7235d-4a4c-57b4-91bd-cd6cc5d42870"))
+(wire(pts(xy 242.5700 162.5600)(xy 245.1100 162.5600))(stroke(width 0)(type default))(uuid "e3a1951d-7edf-547e-9d17-cbf661e2debf"))
+(label "PRE"(at 245.1100 162.5600 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "903b8f66-feea-5457-9d5f-7eec30532398"))
+(wire(pts(xy 242.5700 160.0200)(xy 245.1100 160.0200))(stroke(width 0)(type default))(uuid "62af14b7-695b-520e-9d36-2deb7abeed70"))
+(label "LP1"(at 245.1100 160.0200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "73e9960d-1fc0-566f-9ae2-a9a34da9287d"))
+(symbol(lib_id "Audio:PT2399")(at 229.8700 172.7200 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "44e7261f-2c18-5cfd-8d13-61b3591af307")(property "Reference" "U3"(at 229.8700 154.7200 0)(effects(font(size 1.2 1.2))))(property "Value" "PT2399"(at 229.8700 157.2600 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_DIP:DIP-16_W7.62mm"(at 229.8700 159.8000 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "95a57f9f-e9cc-5409-b74d-90f26bcd1c76"))(pin "2"(uuid "3c0f776f-c0d6-529a-b79b-9b28784e77f3"))(pin "3"(uuid "4b83652c-e68c-523f-9827-17294982f3bb"))(pin "4"(uuid "e00756ef-ccc2-543a-b2af-9e3ca8dc849f"))(pin "5"(uuid "f80989f4-6784-58a5-ad96-57fe755eb75d"))(pin "6"(uuid "0cec1ce8-326a-5d37-af47-4f57e8681b7d"))(pin "7"(uuid "105e500c-f413-5686-b85b-50b621f63dd5"))(pin "8"(uuid "1cee7da4-d2b7-5b1f-aa02-75f6cb0380a1"))(pin "9"(uuid "166bae2e-ded2-58aa-a804-583d30322336"))(pin "10"(uuid "54bdf50e-86af-596c-82cb-7b32d5281776"))(pin "11"(uuid "76f44d2b-699d-5aef-9d13-656e2e8ed697"))(pin "12"(uuid "cd655fcf-32e3-5418-80ec-fb12fc4d5a34"))(pin "13"(uuid "5780581b-21fc-52f4-bec6-85a69dee124d"))(pin "14"(uuid "e275c79b-a1ac-5a8a-b3ed-15ba60d766cc"))(pin "15"(uuid "46dd26c2-1f4c-5c04-8a69-1a68484fa584"))(pin "16"(uuid "5872e69e-3f99-544e-9bc4-108154de2e3b"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U3")(unit 1)))))
+(wire(pts(xy 317.5000 172.7200)(xy 314.9600 172.7200))(stroke(width 0)(type default))(uuid "261c6863-7e44-5cce-8797-25e41374dc0f"))
+(label "CC0"(at 314.9600 172.7200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "69c0d47c-860f-5831-972b-bb0cace9da72"))
+(wire(pts(xy 325.1200 172.7200)(xy 327.6600 172.7200))(stroke(width 0)(type default))(uuid "2fe11176-edab-5185-b994-862cbaffcb4d"))
+(label "GND"(at 327.6600 172.7200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "abdd823d-f7d0-5f5e-b908-77e025033b51"))
+(symbol(lib_id "Device:C")(at 321.3100 172.7200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "d5977f4d-c624-5c06-bc8a-d682a6137b38")(property "Reference" "C23"(at 321.3100 167.7200 90)(effects(font(size 1.2 1.2))))(property "Value" "100n"(at 321.3100 170.2600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 321.3100 172.8000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "080ea9ed-5893-5ef2-875b-c78aa017c29a"))(pin "2"(uuid "68da80f5-b873-59b8-b28f-b3964b92cc05"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C23")(unit 1)))))
+(wire(pts(xy 363.2200 172.7200)(xy 360.6800 172.7200))(stroke(width 0)(type default))(uuid "4c969c25-b71b-5153-8dee-b15ec28eaad1"))
+(label "M9"(at 360.6800 172.7200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "cd27622e-75f1-5cab-ad0a-02943be70146"))
+(wire(pts(xy 370.8400 172.7200)(xy 373.3800 172.7200))(stroke(width 0)(type default))(uuid "16cac07e-cc57-5156-88b5-da52138da294"))
+(label "M10"(at 373.3800 172.7200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "64b7610e-909c-52d3-9504-d6afeb55fcbd"))
+(symbol(lib_id "Device:C")(at 367.0300 172.7200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "b6fb71ba-552d-5b95-9792-cde9753c95ea")(property "Reference" "C24"(at 367.0300 167.7200 90)(effects(font(size 1.2 1.2))))(property "Value" "82n"(at 367.0300 170.2600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 367.0300 172.8000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "217f20d1-96c8-5a73-9b41-27ebf07fceb6"))(pin "2"(uuid "5c5463f3-4913-5597-8748-1b216c392d7b"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C24")(unit 1)))))
+(wire(pts(xy 317.5000 195.5800)(xy 314.9600 195.5800))(stroke(width 0)(type default))(uuid "e5764cf3-b3f1-5811-9cfa-90f4e4b030be"))
+(label "M11"(at 314.9600 195.5800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "663eaf4b-9d8e-5054-8e98-02debaa4b40a"))
+(wire(pts(xy 325.1200 195.5800)(xy 327.6600 195.5800))(stroke(width 0)(type default))(uuid "debf373a-91c2-5ec3-81bd-ed5368dca224"))
+(label "DAC"(at 327.6600 195.5800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "dd5c51bd-f069-5cc5-a91c-f72318c0a303"))
+(symbol(lib_id "Device:C")(at 321.3100 195.5800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "6e34d80b-9c85-588d-a99e-fefeb281a5d6")(property "Reference" "C25"(at 321.3100 190.5800 90)(effects(font(size 1.2 1.2))))(property "Value" "82n"(at 321.3100 193.1200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 321.3100 195.6600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b6329cf1-a1cd-5fcf-abc8-d0b5c0e215cd"))(pin "2"(uuid "f19b6c29-fb71-565a-95a4-7f9df965561b"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C25")(unit 1)))))
+(wire(pts(xy 363.2200 195.5800)(xy 360.6800 195.5800))(stroke(width 0)(type default))(uuid "c856b87b-bee7-5d7a-b06b-bc8d5ae1bdd6"))
+(label "VCO"(at 360.6800 195.5800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "bc1b6a9d-51f4-5c32-ad3c-baddc2380e05"))
+(wire(pts(xy 370.8400 195.5800)(xy 373.3800 195.5800))(stroke(width 0)(type default))(uuid "9a72a768-9b63-5933-b303-2691a87f3dd9"))
+(label "SPEED"(at 373.3800 195.5800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "8519b999-b7f8-5558-aa22-5b47f4a7b560"))
+(symbol(lib_id "Device:R")(at 367.0300 195.5800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "cca02673-bd7e-5108-b107-a06a7d5248ff")(property "Reference" "R18"(at 367.0300 190.5800 90)(effects(font(size 1.2 1.2))))(property "Value" "2.7k"(at 367.0300 193.1200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 367.0300 195.6600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "7d4d38ad-dba6-5d9e-93df-501a1797c48d"))(pin "2"(uuid "d69e409a-4580-50fe-a398-dcf1682abaec"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R18")(unit 1)))))
+(wire(pts(xy 226.0600 218.4400)(xy 223.5200 218.4400))(stroke(width 0)(type default))(uuid "44c87e0f-e2d1-55b6-9936-3b204e180d0d"))
+(label "SPEED"(at 223.5200 218.4400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "f1630d20-df94-586e-8379-a6251d90d18e"))
+(wire(pts(xy 233.6800 218.4400)(xy 236.2200 218.4400))(stroke(width 0)(type default))(uuid "e0a7b6eb-a276-5c0a-b137-902fbeb6300e"))
+(label "GND"(at 236.2200 218.4400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "926ed4e1-f831-5a35-b548-ef6bf127d07f"))
+(symbol(lib_id "Device:R")(at 229.8700 218.4400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "b31b4fc1-c79a-5e65-b388-e594d028f5f4")(property "Reference" "R19"(at 229.8700 213.4400 90)(effects(font(size 1.2 1.2))))(property "Value" "100k"(at 229.8700 215.9800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 229.8700 218.5200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "5996f636-e180-5a76-a3f1-6b7be28fbb7e"))(pin "2"(uuid "b5d682df-a775-59ec-971b-2541253b9da0"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R19")(unit 1)))))
+(wire(pts(xy 270.5100 215.9000)(xy 267.9700 215.9000))(stroke(width 0)(type default))(uuid "1eece597-55c0-5f9f-ac9c-2f2146ff84ab"))
+(label "GND"(at 267.9700 215.9000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "9f41f848-105f-527c-aa10-47bb1e30f0b8"))
+(wire(pts(xy 270.5100 218.4400)(xy 267.9700 218.4400))(stroke(width 0)(type default))(uuid "a58592e4-fdf7-5f60-abfa-2fbe811d5ab2"))
+(label "SPEED"(at 267.9700 218.4400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "acde3e99-9a6f-5e88-939a-86ca1fcb93f2"))
+(wire(pts(xy 270.5100 220.9800)(xy 267.9700 220.9800))(stroke(width 0)(type default))(uuid "0861bdaf-76fe-5d55-b5ce-decea62ab365"))
+(label "SPEED"(at 267.9700 220.9800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "ef5d698b-1d7e-5769-b467-4c1d6ebf49cb"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 275.5900 218.4400 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "20dd1384-8d80-58dc-a932-f635271c957e")(property "Reference" "J8"(at 275.5900 210.4400 0)(effects(font(size 1.2 1.2))))(property "Value" "TIME"(at 275.5900 212.9800 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 275.5900 215.5200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "2009cfc2-2e04-56c6-b99d-3afa82f88225"))(pin "2"(uuid "2fcfc3ab-b136-53b7-b597-ac4964554dfc"))(pin "3"(uuid "0ff26c28-871e-567e-8895-bb1301da32b9"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J8")(unit 1)))))
+(wire(pts(xy 321.3100 214.6300)(xy 321.3100 212.0900))(stroke(width 0)(type default))(uuid "60e82337-7193-504c-b22e-1bbc407778ba"))
+(label "GND"(at 321.3100 212.0900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "59f8723c-8565-5227-ad1f-d94178059485"))
+(wire(pts(xy 325.1200 218.4400)(xy 327.6600 218.4400))(stroke(width 0)(type default))(uuid "fa138587-83b6-5865-83c7-14e45ee0f853"))
+(label "SPEED"(at 327.6600 218.4400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "97ee232c-6970-5d0e-b55b-7f0dcb06e045"))
+(wire(pts(xy 321.3100 222.2500)(xy 321.3100 224.7900))(stroke(width 0)(type default))(uuid "ea40d274-7dc9-5dca-ab74-9315b866abe8"))
+(label "SPEED"(at 321.3100 224.7900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "47fcc53d-0d5d-5fdc-8745-94a7ec49c189"))
+(symbol(lib_id "Device:R_Potentiometer")(at 321.3100 218.4400 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "bfe2568c-e48f-5abf-89b3-cd96eabb5500")(property "Reference" "RV4"(at 314.3100 210.4400 0)(effects(font(size 1.2 1.2))))(property "Value" "TIME_B25k"(at 314.3100 212.9800 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 314.3100 215.5200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "0f025b49-8bdc-5c13-93f0-d88825f6f010"))(pin "2"(uuid "553a2728-3303-5c63-ae32-02200a089301"))(pin "3"(uuid "49412658-1444-5d69-9791-25ab9954ecbd"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "RV4")(unit 1)))))
+(rectangle(start 205.5 125)(end 389.5 232)(stroke(width 0.32)(type default))(fill(type none))(uuid "7e302f0e-7cd8-58e8-b252-206c74d83f6b"))
+(text "06    /    Reconstruction and repeats"(exclude_from_sim no)(at 208.5000 241.0000 0)(effects(font(size 2 2))(justify left))(uuid "520f5e49-d476-5337-8def-61e15840729a"))
+(text "B is the reconstruction filter junction. ECHO feeds independent repeat and mix pots."(exclude_from_sim no)(at 208.5000 247.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "583b770d-0b2c-54a1-8ec8-22aebd10d49c"))
+(wire(pts(xy 226.0600 261.6200)(xy 223.5200 261.6200))(stroke(width 0)(type default))(uuid "45fd9b36-b7c4-5e0f-b708-7074903c0812"))
+(label "DAC"(at 223.5200 261.6200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "632e2f04-5775-5fdb-9835-5c5c6ae8a66b"))
+(wire(pts(xy 233.6800 261.6200)(xy 236.2200 261.6200))(stroke(width 0)(type default))(uuid "12bbc035-89dc-5290-a4f6-b180d45cfe87"))
+(label "B"(at 236.2200 261.6200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "e06ef01c-663c-58ac-b13d-74dc0579060d"))
+(symbol(lib_id "Device:R")(at 229.8700 261.6200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "dec1b208-7091-5ba4-aab4-d78c076d298e")(property "Reference" "R20"(at 229.8700 256.6200 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 229.8700 259.1600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 229.8700 261.7000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "4896d330-08bf-5168-b115-284e9bb2bffe"))(pin "2"(uuid "72dce8ac-17ce-5fdc-945c-9d3abf2ecdf7"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R20")(unit 1)))))
+(wire(pts(xy 271.7800 261.6200)(xy 269.2400 261.6200))(stroke(width 0)(type default))(uuid "ae9db3a5-3a82-5cb5-bd6a-a8ff723cee68"))
+(label "B"(at 269.2400 261.6200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "8d862362-3c09-5719-ab8f-42dd1b88b70b"))
+(wire(pts(xy 279.4000 261.6200)(xy 281.9400 261.6200))(stroke(width 0)(type default))(uuid "76edaf88-1ef1-559e-87e1-e92d7ebb8d8b"))
+(label "LP2"(at 281.9400 261.6200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "a0548648-2abb-5111-ad14-1d1cae7b3d51"))
+(symbol(lib_id "Device:R")(at 275.5900 261.6200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "f48bffb4-150b-5245-a58f-b5549a8a530f")(property "Reference" "R21"(at 275.5900 256.6200 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 275.5900 259.1600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 275.5900 261.7000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f1c7e1b1-27ea-56ed-b331-fd60ac9af26e"))(pin "2"(uuid "5512678b-81d0-5992-bea2-4e3a936198b1"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R21")(unit 1)))))
+(wire(pts(xy 317.5000 261.6200)(xy 314.9600 261.6200))(stroke(width 0)(type default))(uuid "2997a9bd-38dc-587f-b0f8-6ab5e453330f"))
+(label "WET"(at 314.9600 261.6200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "9f6fa89d-9750-5297-9c17-bffa2b37acfe"))
+(wire(pts(xy 325.1200 261.6200)(xy 327.6600 261.6200))(stroke(width 0)(type default))(uuid "7f21b52b-49b6-598a-8c4d-e34a961468ec"))
+(label "B"(at 327.6600 261.6200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "e082e099-979a-57fb-8c8f-1f2d769ef3a0"))
+(symbol(lib_id "Device:R")(at 321.3100 261.6200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "1e119647-e5dd-5528-9269-d8fa33579d40")(property "Reference" "R22"(at 321.3100 256.6200 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 321.3100 259.1600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 321.3100 261.7000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "b6f6889e-b860-577e-86c7-45a01b5d474a"))(pin "2"(uuid "517072bd-cfb7-5caa-932b-74b181b8620c"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R22")(unit 1)))))
+(wire(pts(xy 363.2200 261.6200)(xy 360.6800 261.6200))(stroke(width 0)(type default))(uuid "194d3486-2e60-5c0d-af42-c15e1bca1a41"))
+(label "B"(at 360.6800 261.6200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "0b234903-a6e8-54dd-939c-8b77ffe19b88"))
+(wire(pts(xy 370.8400 261.6200)(xy 373.3800 261.6200))(stroke(width 0)(type default))(uuid "8256b008-fdbb-5c31-a387-d1e3cf7db09b"))
+(label "GND"(at 373.3800 261.6200 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "e6fc2772-c58d-5bc8-baaa-fc02e4fe2796"))
+(symbol(lib_id "Device:C")(at 367.0300 261.6200 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "64ebe768-119c-51a4-a9fe-157580c6f9d0")(property "Reference" "C26"(at 367.0300 256.6200 90)(effects(font(size 1.2 1.2))))(property "Value" "5.6n"(at 367.0300 259.1600 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 367.0300 261.7000 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f7f23bf8-73b8-5da3-a6ec-889bda4588dd"))(pin "2"(uuid "60ea95b4-560c-501a-9783-67795e35f089"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C26")(unit 1)))))
+(wire(pts(xy 226.0600 284.4800)(xy 223.5200 284.4800))(stroke(width 0)(type default))(uuid "91a17f79-21be-5a13-bd54-639e7f09fd21"))
+(label "WET"(at 223.5200 284.4800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a1383a77-b49a-5b78-8c12-6abe8abc290f"))
+(wire(pts(xy 233.6800 284.4800)(xy 236.2200 284.4800))(stroke(width 0)(type default))(uuid "447017e3-3a1d-59f3-8eaa-c40f776aa3d2"))
+(label "LP2"(at 236.2200 284.4800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "48bfdae5-6ec2-5972-a029-798ccad39fd3"))
+(symbol(lib_id "Device:C")(at 229.8700 284.4800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "bf2c3db7-c5bb-590b-800a-adbec34cb54d")(property "Reference" "C27"(at 229.8700 279.4800 90)(effects(font(size 1.2 1.2))))(property "Value" "1n"(at 229.8700 282.0200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 229.8700 284.5600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "e5cfa3c4-1e28-5d38-a353-9045b16fab7e"))(pin "2"(uuid "a47fbf2f-e87d-5862-a714-9327743bdba6"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C27")(unit 1)))))
+(wire(pts(xy 271.7800 284.4800)(xy 269.2400 284.4800))(stroke(width 0)(type default))(uuid "b9c34802-1a24-5aa0-a250-2c4ed180344f"))
+(label "WET"(at 269.2400 284.4800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "af656ddc-94e7-5208-8c2d-284e850308b9"))
+(wire(pts(xy 279.4000 284.4800)(xy 281.9400 284.4800))(stroke(width 0)(type default))(uuid "6e273cf9-d7e4-5bfb-a945-0685e434bd0c"))
+(label "ECHO"(at 281.9400 284.4800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "f48fd5c9-a9c2-50ec-a7fe-8dc4d28e9081"))
+(symbol(lib_id "Device:C")(at 275.5900 284.4800 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "f3468e79-7583-509a-8434-5b2a7b6475e1")(property "Reference" "C28"(at 275.5900 279.4800 90)(effects(font(size 1.2 1.2))))(property "Value" "1u"(at 275.5900 282.0200 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 275.5900 284.5600 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "2ee7bc7a-c1a7-5193-a813-4efbf7986eec"))(pin "2"(uuid "05226329-37fc-5dad-a3a5-dd4aea710f8e"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C28")(unit 1)))))
+(wire(pts(xy 316.2300 281.9400)(xy 313.6900 281.9400))(stroke(width 0)(type default))(uuid "e2902db9-d3b9-566d-8305-78d3f8ba39f5"))
+(label "GND"(at 313.6900 281.9400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "146cee22-5eb6-582e-9b69-a17d5cf9ad50"))
+(wire(pts(xy 316.2300 284.4800)(xy 313.6900 284.4800))(stroke(width 0)(type default))(uuid "bac189e7-bb98-5ac0-a2cc-4b29fdb3beae"))
+(label "REPEAT"(at 313.6900 284.4800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "ea96eeab-d77a-5fba-a181-8d339ae4d227"))
+(wire(pts(xy 316.2300 287.0200)(xy 313.6900 287.0200))(stroke(width 0)(type default))(uuid "bb9038bf-5df5-5a3b-9b77-ff73f74a3d10"))
+(label "ECHO"(at 313.6900 287.0200 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "2c7ffb51-cc88-5573-a5da-a69511edaa79"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 321.3100 284.4800 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "42265b2d-dc12-5841-a4f7-95f1992461f1")(property "Reference" "J9"(at 321.3100 276.4800 0)(effects(font(size 1.2 1.2))))(property "Value" "REPEAT"(at 321.3100 279.0200 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 321.3100 281.5600 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "57588837-f39e-5f4b-b1a4-4672d3d3e947"))(pin "2"(uuid "5c8ca15f-0d6f-50c1-8427-33e3777a481d"))(pin "3"(uuid "514a1ea7-8297-502b-b7ac-114f096523c8"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J9")(unit 1)))))
+(wire(pts(xy 367.0300 280.6700)(xy 367.0300 278.1300))(stroke(width 0)(type default))(uuid "a6138891-7eed-5a73-9f42-f8c4f19cd27e"))
+(label "GND"(at 367.0300 278.1300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "b409d0bd-01dc-5702-ba8c-7b630b37ec61"))
+(wire(pts(xy 370.8400 284.4800)(xy 373.3800 284.4800))(stroke(width 0)(type default))(uuid "3d822023-267d-5235-bb76-1209f5a83993"))
+(label "REPEAT"(at 373.3800 284.4800 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "a5174792-4a35-5fd5-b876-7d36c3ea3456"))
+(wire(pts(xy 367.0300 288.2900)(xy 367.0300 290.8300))(stroke(width 0)(type default))(uuid "6f7fce38-1fd6-5959-a3c3-e757af63f38b"))
+(label "ECHO"(at 367.0300 290.8300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "464be13f-eb81-55fe-9630-75bee6a75c19"))
+(symbol(lib_id "Device:R_Potentiometer")(at 367.0300 284.4800 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "7a835950-33cc-59c1-8301-276178e40e61")(property "Reference" "RV5"(at 360.0300 276.4800 0)(effects(font(size 1.2 1.2))))(property "Value" "REPEAT_B25k"(at 360.0300 279.0200 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 360.0300 281.5600 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "412380c0-2c72-52c0-a02e-7bcdd486d9cb"))(pin "2"(uuid "27675500-ee9a-5fa3-bd9d-1d7dffa8189f"))(pin "3"(uuid "ecd0a586-a929-5ae0-b562-277b2963f28e"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "RV5")(unit 1)))))
+(wire(pts(xy 224.7900 304.8000)(xy 222.2500 304.8000))(stroke(width 0)(type default))(uuid "3a1e4741-29f6-5d11-89f9-37fac3dd1a1f"))
+(label "GND"(at 222.2500 304.8000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a769fa72-321e-5f69-80f4-04ed31eb6b7e"))
+(wire(pts(xy 224.7900 307.3400)(xy 222.2500 307.3400))(stroke(width 0)(type default))(uuid "843ea8ca-5f34-59cf-ae3c-823f43bc4d08"))
+(label "MIX"(at 222.2500 307.3400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a31d600d-474b-58e5-84c8-eebef4a9800d"))
+(wire(pts(xy 224.7900 309.8800)(xy 222.2500 309.8800))(stroke(width 0)(type default))(uuid "7279d498-7858-508f-acf4-262b94ce2233"))
+(label "ECHO"(at 222.2500 309.8800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "9cc0acc5-be36-5805-aa6a-05dbeb57d838"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 229.8700 307.3400 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "7a7d41ea-0671-50dc-b62e-298aa4031871")(property "Reference" "J10"(at 229.8700 299.3400 0)(effects(font(size 1.2 1.2))))(property "Value" "MIX"(at 229.8700 301.8800 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 229.8700 304.4200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "1e747795-792a-56e2-99fe-874b29a4f336"))(pin "2"(uuid "139689e1-ceff-5474-ab56-855a70bd76ec"))(pin "3"(uuid "4c62c4f3-e3e8-5c39-8a92-e9b2fd0fd23f"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J10")(unit 1)))))
+(wire(pts(xy 275.5900 303.5300)(xy 275.5900 300.9900))(stroke(width 0)(type default))(uuid "6e37098b-9bfe-57aa-bb5b-00b370b87cf5"))
+(label "GND"(at 275.5900 300.9900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "42a5fc1b-526a-52cf-bc9c-d8d1f73b2a17"))
+(wire(pts(xy 279.4000 307.3400)(xy 281.9400 307.3400))(stroke(width 0)(type default))(uuid "8ed0fb1a-b5cf-5caf-801c-c9e339eadaec"))
+(label "MIX"(at 281.9400 307.3400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "c9ad602a-c6af-54d1-a247-4f894a9fe3b1"))
+(wire(pts(xy 275.5900 311.1500)(xy 275.5900 313.6900))(stroke(width 0)(type default))(uuid "6be541da-dde8-57be-a534-13c4303a01ac"))
+(label "ECHO"(at 275.5900 313.6900 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "6a764480-c1ee-5b8d-b43e-b0d1cf898e8b"))
+(symbol(lib_id "Device:R_Potentiometer")(at 275.5900 307.3400 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "dbe7ae39-2b77-57dd-aba1-1bb6f5c9d06f")(property "Reference" "RV6"(at 268.5900 299.3400 0)(effects(font(size 1.2 1.2))))(property "Value" "MIX_B25k"(at 268.5900 301.8800 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 268.5900 304.4200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "17a4faf6-fbae-52f3-9845-9470a00c2d39"))(pin "2"(uuid "869bdfdf-3a08-5488-8e26-eaa1f994cecf"))(pin "3"(uuid "2710e9bc-7936-53f2-84ce-0064f66dbc12"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "RV6")(unit 1)))))
+(wire(pts(xy 317.5000 307.3400)(xy 314.9600 307.3400))(stroke(width 0)(type default))(uuid "bc31ef7f-0168-57e5-9e57-7953a74c60e3"))
+(label "MIX"(at 314.9600 307.3400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "75fe6337-5760-5be6-ab0b-be26f647ee14"))
+(wire(pts(xy 325.1200 307.3400)(xy 327.6600 307.3400))(stroke(width 0)(type default))(uuid "30f72d45-bd68-5b87-a588-8f20157de374"))
+(label "WAC"(at 327.6600 307.3400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "0cac2645-b158-55e7-a031-70d4d17e7698"))
+(symbol(lib_id "Device:C")(at 321.3100 307.3400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "e1e8ebd4-ed51-59c5-92fa-3d744dbbfa14")(property "Reference" "C30"(at 321.3100 302.3400 90)(effects(font(size 1.2 1.2))))(property "Value" "1u"(at 321.3100 304.8800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 321.3100 307.4200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "0e6bddf4-7926-5cc0-b4ac-55b026d7466a"))(pin "2"(uuid "10d25124-6317-5008-bdc5-7ef790004764"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C30")(unit 1)))))
+(wire(pts(xy 363.2200 307.3400)(xy 360.6800 307.3400))(stroke(width 0)(type default))(uuid "6e2c73ac-954c-5ca9-b9cb-2836c1af0cd9"))
+(label "WAC"(at 360.6800 307.3400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "e3642d39-f8ad-53c1-8745-3cc68ef582e3"))
+(wire(pts(xy 370.8400 307.3400)(xy 373.3800 307.3400))(stroke(width 0)(type default))(uuid "228e167d-b89d-5bd0-96e6-16a965afd83d"))
+(label "SUM"(at 373.3800 307.3400 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "cad2b834-67fb-5775-97bf-6533177d1945"))
+(symbol(lib_id "Device:R")(at 367.0300 307.3400 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "6d3b21f8-4442-5ae4-9e45-d1dc10d69691")(property "Reference" "R24"(at 367.0300 302.3400 90)(effects(font(size 1.2 1.2))))(property "Value" "47k"(at 367.0300 304.8800 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 367.0300 307.4200 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "69b41d4f-046b-59b7-b23d-2db96091be96"))(pin "2"(uuid "baec58b9-1917-51d2-a13b-2566ef7f21c3"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R24")(unit 1)))))
+(rectangle(start 205.5 236)(end 389.5 320)(stroke(width 0.32)(type default))(fill(type none))(uuid "fb7c8235-4841-521e-9652-618e4226d7ce"))
+(text "07    /    Active blend and output"(exclude_from_sim no)(at 399.0000 19.0000 0)(effects(font(size 2 2))(justify left))(uuid "ae7e7ebe-6afe-5e3d-9e7b-75c70404ded3"))
+(text "Equal summing resistors and gain of two preserve the direct signal."(exclude_from_sim no)(at 399.0000 25.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "93bf56a1-f73d-503e-b65f-d3da0bb40f74"))
+(wire(pts(xy 416.5600 39.3700)(xy 414.0200 39.3700))(stroke(width 0)(type default))(uuid "c254c21c-e4dc-551c-94ce-2a6b146ad8a8"))
+(label "DRY"(at 414.0200 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "c78294d3-8c40-51a8-b4c5-70f876c40b9c"))
+(wire(pts(xy 424.1800 39.3700)(xy 426.7200 39.3700))(stroke(width 0)(type default))(uuid "222587b5-7a48-5a48-9230-6c7ec66265dd"))
+(label "SUM"(at 426.7200 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "83763199-7b40-5332-8c07-9acefa1aa54f"))
+(symbol(lib_id "Device:R")(at 420.3700 39.3700 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "efddb628-73f6-578f-821f-f8e9325abd50")(property "Reference" "R25"(at 420.3700 34.3700 90)(effects(font(size 1.2 1.2))))(property "Value" "47k"(at 420.3700 36.9100 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 420.3700 39.4500 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "ff95c2d8-6d7c-51ac-8bb3-476c9fff0ac9"))(pin "2"(uuid "d1559532-bec6-5da9-9b23-8edae0129d86"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R25")(unit 1)))))
+(wire(pts(xy 458.4700 36.8300)(xy 455.9300 36.8300))(stroke(width 0)(type default))(uuid "16abc469-6a50-54b0-8599-31929576866d"))
+(label "SUM"(at 455.9300 36.8300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "dadc3edc-ac62-5b3a-b57f-b082e96a4ca2"))
+(wire(pts(xy 458.4700 41.9100)(xy 455.9300 41.9100))(stroke(width 0)(type default))(uuid "28b7fdcd-de57-5fc5-8572-e3cef86a3df3"))
+(label "NEG"(at 455.9300 41.9100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "59a69e9f-b59b-5d70-a45e-53411a603cdc"))
+(wire(pts(xy 473.7100 39.3700)(xy 476.2500 39.3700))(stroke(width 0)(type default))(uuid "4dcb07cf-998f-5ec6-a8d9-851a99e4c586"))
+(label "OUT"(at 476.2500 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "283cedad-5a16-5e94-b0eb-5b235033a79e"))
+(symbol(lib_id "RIFFVORA:OPA2134")(at 466.0900 39.3700 0)(unit 2)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "3117b870-a7ef-5695-9e07-a23af2105658")(property "Reference" "U2"(at 466.0900 31.3700 0)(effects(font(size 1.2 1.2))))(property "Value" "OPA2134PA"(at 466.0900 33.9100 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Package_DIP:DIP-8_W7.62mm"(at 466.0900 36.4500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "5"(uuid "6c8e3a8d-5acd-50c9-9505-1935817e14f6"))(pin "6"(uuid "3cf6fa3c-f4e7-5e88-b110-5f3dc0e6369a"))(pin "7"(uuid "abb55ddc-a651-57e5-8d90-de45949920d3"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "U2")(unit 2)))))
+(wire(pts(xy 508.0000 39.3700)(xy 505.4600 39.3700))(stroke(width 0)(type default))(uuid "5ed76662-00cc-5b79-8e8c-9b002a2bfe24"))
+(label "NEG"(at 505.4600 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "980d9cd0-90de-55c9-846d-756e7db7ec49"))
+(wire(pts(xy 515.6200 39.3700)(xy 518.1600 39.3700))(stroke(width 0)(type default))(uuid "10fc74ec-a391-53cb-9292-16a45fd6c730"))
+(label "VB"(at 518.1600 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "a1d77fa9-3d9e-5651-8079-fbc53b2ef8a0"))
+(symbol(lib_id "Device:R")(at 511.8100 39.3700 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "c476dc6f-4cab-5f57-8a87-41561c87e7ad")(property "Reference" "R26"(at 511.8100 34.3700 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 511.8100 36.9100 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 511.8100 39.4500 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "e8eef4e8-8264-5d28-9425-8eb2a300530c"))(pin "2"(uuid "76bda0e5-6134-5b3b-8997-9d9ebe3adc0f"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R26")(unit 1)))))
+(wire(pts(xy 553.7200 39.3700)(xy 551.1800 39.3700))(stroke(width 0)(type default))(uuid "107c35fd-eb37-51d0-9d2e-501a30ade8e8"))
+(label "OUT"(at 551.1800 39.3700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "7e416ba2-aa71-5f79-9f84-711a774b1e4c"))
+(wire(pts(xy 561.3400 39.3700)(xy 563.8800 39.3700))(stroke(width 0)(type default))(uuid "851388f2-ac08-584b-a54b-af5998b2db0c"))
+(label "NEG"(at 563.8800 39.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "476b6dc3-770d-5b61-90f6-a60d622d734e"))
+(symbol(lib_id "Device:R")(at 557.5300 39.3700 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "f648dea7-0ab2-5323-b8d8-e483b3bc3ccb")(property "Reference" "R27"(at 557.5300 34.3700 90)(effects(font(size 1.2 1.2))))(property "Value" "10k"(at 557.5300 36.9100 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 557.5300 39.4500 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "9077eac8-98d2-575f-aa33-08e04f109d1f"))(pin "2"(uuid "4195805a-798a-53a8-8599-1a5ed07a9c02"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R27")(unit 1)))))
+(wire(pts(xy 416.5600 62.2300)(xy 414.0200 62.2300))(stroke(width 0)(type default))(uuid "df77d337-079c-5586-9026-eaca2755f206"))
+(label "OUT"(at 414.0200 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "483978be-cef7-56c0-b20d-2918c4970100"))
+(wire(pts(xy 424.1800 62.2300)(xy 426.7200 62.2300))(stroke(width 0)(type default))(uuid "c29c3428-cad4-5dc4-8f83-991fc05af890"))
+(label "ACOUT"(at 426.7200 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "5994c4d1-9a1b-5afe-b82f-d03ee4c7bc97"))
+(symbol(lib_id "Device:C")(at 420.3700 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "1c1c179e-22cb-58cb-a556-91c5bb1e388a")(property "Reference" "C31"(at 420.3700 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "1u"(at 420.3700 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"(at 420.3700 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "e56426e9-bf9c-52db-a68d-a829148f689a"))(pin "2"(uuid "52144316-cffb-53a2-b12a-556be341cc08"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "C31")(unit 1)))))
+(wire(pts(xy 462.2800 62.2300)(xy 459.7400 62.2300))(stroke(width 0)(type default))(uuid "a53eca0f-d7e8-559a-b597-5f8be396a203"))
+(label "ACOUT"(at 459.7400 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "e134b70e-2c2c-5895-9659-8e94b8147835"))
+(wire(pts(xy 469.9000 62.2300)(xy 472.4400 62.2300))(stroke(width 0)(type default))(uuid "b451fd0c-a3b7-55f2-b728-3005eb328b99"))
+(label "RET2"(at 472.4400 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "55937a9c-8dbd-5549-a9ee-4b67eaa98235"))
+(symbol(lib_id "Device:R")(at 466.0900 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "a4b26f6e-50f7-5165-a2f6-09b8a9e4bcd0")(property "Reference" "R28"(at 466.0900 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "1k"(at 466.0900 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 466.0900 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "99851f4f-46a6-5faa-97eb-64523ce4d606"))(pin "2"(uuid "337290e9-b784-5823-8ab4-b0bbdbfe55d4"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R28")(unit 1)))))
+(wire(pts(xy 508.0000 62.2300)(xy 505.4600 62.2300))(stroke(width 0)(type default))(uuid "1a62e01c-ada0-5fef-9ece-5738d881d59d"))
+(label "RET2"(at 505.4600 62.2300 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "89fa0773-8228-5b57-81a1-5a8cdc6079a1"))
+(wire(pts(xy 515.6200 62.2300)(xy 518.1600 62.2300))(stroke(width 0)(type default))(uuid "918a1c00-5c5e-55ef-932e-b92472df892d"))
+(label "GND"(at 518.1600 62.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "4d6558ff-9267-5ae0-9a7e-1f6d221b7883"))
+(symbol(lib_id "Device:R")(at 511.8100 62.2300 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "0296888e-8797-55ff-8475-e2647d7eeef7")(property "Reference" "R29"(at 511.8100 57.2300 90)(effects(font(size 1.2 1.2))))(property "Value" "1M"(at 511.8100 59.7700 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 511.8100 62.3100 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "7f5970a3-06ab-5c58-98b9-17769b8a9411"))(pin "2"(uuid "3aa0e8f0-1bfa-5c06-9b0c-4db9d2463840"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R29")(unit 1)))))
+(rectangle(start 396.0 14)(end 580.0 75)(stroke(width 0.32)(type default))(fill(type none))(uuid "bef19341-c6e8-5657-b6ff-f0ae8657a0ab"))
+(text "08    /    Panel wiring and indication"(exclude_from_sim no)(at 399.0000 84.0000 0)(effects(font(size 2 2))(justify left))(uuid "0f122224-dda6-501d-87dd-caf160f5a103"))
+(text "Audio jacks use tip then sleeve. DC jack uses outer then centre. Both LEDs are red."(exclude_from_sim no)(at 399.0000 90.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "2035c8eb-141f-5d50-9683-cec57fed7834"))
+(wire(pts(xy 415.2900 104.1400)(xy 412.7500 104.1400))(stroke(width 0)(type default))(uuid "beb2f364-0fe0-5896-931b-7710f31683e0"))
+(label "IN"(at 412.7500 104.1400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "75478327-b9cc-5676-9d5f-8b81b3cb1a8b"))
+(wire(pts(xy 415.2900 106.6800)(xy 412.7500 106.6800))(stroke(width 0)(type default))(uuid "9d4594fb-a43e-56e0-9a4f-b620300267bb"))
+(label "GND"(at 412.7500 106.6800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "1320735e-4049-5797-bd93-6b5970387dbd"))
+(symbol(lib_id "Connector_Generic:Conn_01x02")(at 420.3700 104.1400 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "17ddce17-e718-51e9-af87-644e6a17bfd1")(property "Reference" "J11"(at 420.3700 96.1400 0)(effects(font(size 1.2 1.2))))(property "Value" "GUITAR"(at 420.3700 98.6800 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 420.3700 101.2200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "d2a6cc63-e64c-574f-bcbe-d91e0b048384"))(pin "2"(uuid "47abe802-f686-5f24-af10-52d1954dab21"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J11")(unit 1)))))
+(wire(pts(xy 461.0100 104.1400)(xy 458.4700 104.1400))(stroke(width 0)(type default))(uuid "783a95be-ab81-5462-b6f8-ef28c250e941"))
+(label "AMP"(at 458.4700 104.1400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "13ce3350-bfe9-5963-8e9a-bc3f02cacf99"))
+(wire(pts(xy 461.0100 106.6800)(xy 458.4700 106.6800))(stroke(width 0)(type default))(uuid "ff30d8b2-1d27-5630-b47e-e45dac69f97d"))
+(label "GND"(at 458.4700 106.6800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "c5f9a335-0069-515b-a512-070142e88983"))
+(symbol(lib_id "Connector_Generic:Conn_01x02")(at 466.0900 104.1400 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "a55533bf-a59e-53e4-ae4b-1bce6770f044")(property "Reference" "J12"(at 466.0900 96.1400 0)(effects(font(size 1.2 1.2))))(property "Value" "AMPLIFIER"(at 466.0900 98.6800 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 466.0900 101.2200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "9e67a0d1-0b88-5306-9ca2-22ac6886e080"))(pin "2"(uuid "e9a61672-c474-505d-9c09-76f9342bef1b"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J12")(unit 1)))))
+(wire(pts(xy 506.7300 104.1400)(xy 504.1900 104.1400))(stroke(width 0)(type default))(uuid "15e3650c-4281-5a4a-a768-99e587df9389"))
+(label "DC"(at 504.1900 104.1400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "f218242f-70a5-553f-80d7-a6333a914bd5"))
+(wire(pts(xy 506.7300 106.6800)(xy 504.1900 106.6800))(stroke(width 0)(type default))(uuid "e8c853d2-288b-5487-9e4f-2921bf58b352"))
+(label "GND"(at 504.1900 106.6800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "039f699f-ae57-57d5-8696-3f8b0cb2f125"))
+(symbol(lib_id "Connector_Generic:Conn_01x02")(at 511.8100 104.1400 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "427de1ce-f1a6-5bc1-82e8-b1bf0305a376")(property "Reference" "J13"(at 511.8100 96.1400 0)(effects(font(size 1.2 1.2))))(property "Value" "DC_OUTER_POS"(at 511.8100 98.6800 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 511.8100 101.2200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "0b34e8eb-05c2-52fc-861a-0cf62ef0cf06"))(pin "2"(uuid "6ab71151-e94e-5d94-95a0-ce7b0857ad50"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J13")(unit 1)))))
+(wire(pts(xy 552.4500 101.6000)(xy 549.9100 101.6000))(stroke(width 0)(type default))(uuid "3b6b041b-bb31-5951-8932-605623f8def7"))
+(label "RED"(at 549.9100 101.6000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "0c1c9934-4845-507d-98ae-0b3e731a9603"))
+(wire(pts(xy 552.4500 104.1400)(xy 549.9100 104.1400))(stroke(width 0)(type default))(uuid "02ff6947-0729-5b79-8a97-6c07ced98409"))
+(label "GND"(at 549.9100 104.1400 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "e11bffc6-9fb5-54a0-97cf-6d31b1d95221"))
+(wire(pts(xy 552.4500 106.6800)(xy 549.9100 106.6800))(stroke(width 0)(type default))(uuid "78a0d413-4f92-52bc-b5f8-f8c6481e006e"))
+(label "AMB"(at 549.9100 106.6800 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "2cf5f0d2-dbed-5ad0-b7bc-0b006f6549c4"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 557.5300 104.1400 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "14579138-b230-5e57-8865-0b6ca235e46a")(property "Reference" "J4"(at 557.5300 96.1400 0)(effects(font(size 1.2 1.2))))(property "Value" "LAMPS"(at 557.5300 98.6800 0)(effects(font(size 1.2 1.2))))(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x03_P4.2mm_D0.65mm_OD1.7mm"(at 557.5300 101.2200 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "47f13714-ef29-5090-ba78-f02fc14febfc"))(pin "2"(uuid "151332ab-0402-5f7d-a1fb-240057b931c9"))(pin "3"(uuid "d926b1eb-7675-537b-8bc3-19bc818226d9"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "J4")(unit 1)))))
+(wire(pts(xy 416.5600 127.0000)(xy 414.0200 127.0000))(stroke(width 0)(type default))(uuid "3de55859-292a-5848-949c-902910550545"))
+(label "VP"(at 414.0200 127.0000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "c8fb5c48-aa01-5ac1-a5c8-6cb6d1f34bd7"))
+(wire(pts(xy 424.1800 127.0000)(xy 426.7200 127.0000))(stroke(width 0)(type default))(uuid "1d58dd58-d6c5-554c-980c-475805207467"))
+(label "RED"(at 426.7200 127.0000 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "17054d04-3f07-5abb-b772-bee8e1ea96ec"))
+(symbol(lib_id "Device:R")(at 420.3700 127.0000 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "00f2986e-de9c-5406-82b5-f27edbc96963")(property "Reference" "R30"(at 420.3700 122.0000 90)(effects(font(size 1.2 1.2))))(property "Value" "4.7k"(at 420.3700 124.5400 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 420.3700 127.0800 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "244ef888-e15b-52b2-a720-51f521923123"))(pin "2"(uuid "edf0b123-971a-521b-b160-733b3ecb80be"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R30")(unit 1)))))
+(wire(pts(xy 462.2800 127.0000)(xy 459.7400 127.0000))(stroke(width 0)(type default))(uuid "419b2b4d-6841-5611-b121-069d77bdd98a"))
+(label "K1"(at 459.7400 127.0000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "2ce6b80d-463b-5932-8ee1-bba1c7aa14a4"))
+(wire(pts(xy 469.9000 127.0000)(xy 472.4400 127.0000))(stroke(width 0)(type default))(uuid "e793b260-26ae-57ab-b275-d2e3a07fe246"))
+(label "RED"(at 472.4400 127.0000 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "d103332d-cf9d-572d-aa29-bb713e8dd21e"))
+(symbol(lib_id "Device:LED")(at 466.0900 127.0000 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "bbc20579-584c-55df-bcce-889602b1ee4b")(property "Reference" "D4"(at 466.0900 122.0000 0)(effects(font(size 1.2 1.2))))(property "Value" "RED_3mm"(at 466.0900 124.5400 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 466.0900 127.0800 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "4d4d5717-d081-5426-8f83-c884292c9664"))(pin "2"(uuid "1806e7d9-1c55-53f2-83df-83bd8407a727"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "D4")(unit 1)))))
+(wire(pts(xy 508.0000 127.0000)(xy 505.4600 127.0000))(stroke(width 0)(type default))(uuid "4f15a006-b7d4-56dc-a956-79f3ad31c125"))
+(label "VP"(at 505.4600 127.0000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "303776c0-85dd-58f7-bc64-63bd3b6b9e3c"))
+(wire(pts(xy 515.6200 127.0000)(xy 518.1600 127.0000))(stroke(width 0)(type default))(uuid "25077819-d232-5b40-8c64-7f4547795187"))
+(label "AMB"(at 518.1600 127.0000 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "4c07ec44-0ce9-5f35-b456-b76098c3a50f"))
+(symbol(lib_id "Device:R")(at 511.8100 127.0000 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "7090b9e9-9a75-523e-92ba-eb3e1340c235")(property "Reference" "R31"(at 511.8100 122.0000 90)(effects(font(size 1.2 1.2))))(property "Value" "4.7k"(at 511.8100 124.5400 90)(effects(font(size 1.2 1.2))))(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"(at 511.8100 127.0800 90)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "120a4ea6-1df8-58d8-843a-35b5702f0093"))(pin "2"(uuid "f271842b-3d1c-5fa9-8d8b-5ec281873b0c"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "R31")(unit 1)))))
+(wire(pts(xy 553.7200 127.0000)(xy 551.1800 127.0000))(stroke(width 0)(type default))(uuid "63b96855-153e-5468-9acb-d4051c3cc12b"))
+(label "K2"(at 551.1800 127.0000 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "e8395184-853e-5fe0-a6b0-299f75c8f6cf"))
+(wire(pts(xy 561.3400 127.0000)(xy 563.8800 127.0000))(stroke(width 0)(type default))(uuid "06ec8d88-94cf-522b-b016-24ce9dac35e6"))
+(label "AMB"(at 563.8800 127.0000 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "2e284156-6f49-54ea-b2b5-8060fb0e18d6"))
+(symbol(lib_id "Device:LED")(at 557.5300 127.0000 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "c7491449-110a-570d-85ba-ac98a43865a1")(property "Reference" "D5"(at 557.5300 122.0000 0)(effects(font(size 1.2 1.2))))(property "Value" "RED_3mm"(at 557.5300 124.5400 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 557.5300 127.0800 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "5bb1060c-1c85-580c-95a0-80ee5cf98e10"))(pin "2"(uuid "95a90a01-6a20-5bc4-8a29-eeae100112cb"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "D5")(unit 1)))))
+(rectangle(start 396.0 79)(end 580.0 140)(stroke(width 0.32)(type default))(fill(type none))(uuid "223e00ab-d995-52ab-a3aa-b289b314cbd8"))
+(text "09    /    Mechanical true bypass"(exclude_from_sim no)(at 399.0000 149.0000 0)(effects(font(size 2 2))(justify left))(uuid "c04d551f-f064-5b08-8ed1-b2b5676a5bbd"))
+(text "FS1 and FS2 each gang three poles. Contact 1 is active, 2 common and 3 bypass."(exclude_from_sim no)(at 399.0000 155.0000 0)(effects(font(size 1.25 1.25))(justify left))(uuid "eb603ee2-6a8f-5c6b-83b5-9e7b0df71af8"))
+(wire(pts(xy 425.4500 166.3700)(xy 427.9900 166.3700))(stroke(width 0)(type default))(uuid "854fa878-fec9-5fbc-b491-07019b53e555"))
+(label "IN"(at 427.9900 166.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "ce0b843d-a27d-570d-ac66-45d498741a0d"))
+(wire(pts(xy 415.2900 168.9100)(xy 412.7500 168.9100))(stroke(width 0)(type default))(uuid "f83d2bd5-0365-58b1-84cb-40e4afb25745"))
+(label "FX1"(at 412.7500 168.9100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "d2ae01fc-8b0e-51ab-8c19-2c3514ec3d83"))
+(wire(pts(xy 425.4500 171.4500)(xy 427.9900 171.4500))(stroke(width 0)(type default))(uuid "567ef977-2f94-52af-8c57-ec7a035fc399"))
+(label "GND"(at 427.9900 171.4500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "98e5b5b6-bf0b-504a-b4b3-2c0c911ee729"))
+(symbol(lib_id "Switch:SW_SPDT")(at 420.3700 168.9100 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "7a3a1028-1a64-56b3-8714-8d55ff472593")(property "Reference" "SW1"(at 420.3700 160.9100 0)(effects(font(size 1.2 1.2))))(property "Value" "FS1A"(at 420.3700 163.4500 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 420.3700 165.9900 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "13c52b28-c16d-5e9e-9f9f-4d8095370f7c"))(pin "2"(uuid "00893280-15f5-5078-9b35-19e514e54751"))(pin "3"(uuid "6028f0db-586d-5343-ad7e-5e9f6047489f"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "SW1")(unit 1)))))
+(wire(pts(xy 471.1700 166.3700)(xy 473.7100 166.3700))(stroke(width 0)(type default))(uuid "129cc2d9-eda4-5985-965b-f3a8961c9726"))
+(label "RET1"(at 473.7100 166.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "23cb0418-20f3-5f50-afff-9549a26846f7"))
+(wire(pts(xy 461.0100 168.9100)(xy 458.4700 168.9100))(stroke(width 0)(type default))(uuid "fbac2476-7ee7-5302-802e-2a1042ea9633"))
+(label "LINK"(at 458.4700 168.9100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "93d5f752-40f2-5bd3-9929-4900afb9b39f"))
+(wire(pts(xy 471.1700 171.4500)(xy 473.7100 171.4500))(stroke(width 0)(type default))(uuid "2b32618f-06b9-58b5-b400-a90ad1bd9757"))
+(label "IN"(at 473.7100 171.4500 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "1597cbc7-822e-5e3a-8b6e-66274e2af0e4"))
+(symbol(lib_id "Switch:SW_SPDT")(at 466.0900 168.9100 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "10b17905-62a0-506a-b637-7253352e0f48")(property "Reference" "SW2"(at 466.0900 160.9100 0)(effects(font(size 1.2 1.2))))(property "Value" "FS1B"(at 466.0900 163.4500 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 466.0900 165.9900 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "666c6391-6a04-5cab-9a2c-ec04d4860281"))(pin "2"(uuid "141963a0-9cfc-555a-8b61-460eba9ed498"))(pin "3"(uuid "5826677f-cf55-5030-b650-2d351d278510"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "SW2")(unit 1)))))
+(wire(pts(xy 516.8900 166.3700)(xy 519.4300 166.3700))(stroke(width 0)(type default))(uuid "de73919a-7e99-5cb7-b2b6-59b8a34c7371"))
+(label "GND"(at 519.4300 166.3700 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "5a8408d1-1ef4-5929-b189-468175784bf4"))
+(wire(pts(xy 506.7300 168.9100)(xy 504.1900 168.9100))(stroke(width 0)(type default))(uuid "a743537e-b326-501f-870d-6d7cdf9744db"))
+(label "K1"(at 504.1900 168.9100 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a07876f1-d46b-5384-b79d-7de3e606d371"))
+(no_connect(at 516.8900 171.4500)(uuid "43583146-53e4-588f-9873-a402cc016b6e"))
+(symbol(lib_id "Switch:SW_SPDT")(at 511.8100 168.9100 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "bed37255-7a2f-5b8f-bed7-643e9005823c")(property "Reference" "SW3"(at 511.8100 160.9100 0)(effects(font(size 1.2 1.2))))(property "Value" "FS1C"(at 511.8100 163.4500 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 511.8100 165.9900 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "7ecca9aa-e690-5228-b744-906a21def6c7"))(pin "2"(uuid "5733441b-c625-560d-aa47-1a7cd33c5c8a"))(pin "3"(uuid "441d7c99-2d99-5f0d-b6f4-9d8c7de1a661"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "SW3")(unit 1)))))
+(wire(pts(xy 425.4500 189.2300)(xy 427.9900 189.2300))(stroke(width 0)(type default))(uuid "68186e22-a594-5bfd-b294-7bd69b2a7c6f"))
+(label "LINK"(at 427.9900 189.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "5fb547af-9236-595b-9914-2312a9053389"))
+(wire(pts(xy 415.2900 191.7700)(xy 412.7500 191.7700))(stroke(width 0)(type default))(uuid "ff6cea8a-7f31-5a30-85d4-4cb6718d2509"))
+(label "FX2"(at 412.7500 191.7700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "a2934588-08b6-5941-a5a6-64a1555a1ca4"))
+(wire(pts(xy 425.4500 194.3100)(xy 427.9900 194.3100))(stroke(width 0)(type default))(uuid "6a5e15ed-0a7e-5e17-951f-11970cb05b12"))
+(label "GND"(at 427.9900 194.3100 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "e081db7e-1957-5aaf-bde0-68992b36f42b"))
+(symbol(lib_id "Switch:SW_SPDT")(at 420.3700 191.7700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "123a470d-e335-5875-9631-d7d91d0a157e")(property "Reference" "SW4"(at 420.3700 183.7700 0)(effects(font(size 1.2 1.2))))(property "Value" "FS2A"(at 420.3700 186.3100 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 420.3700 188.8500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "9953fb5f-cc72-50bb-9091-2b107c588a5b"))(pin "2"(uuid "88e699e5-2901-559a-baf2-fad89d86bced"))(pin "3"(uuid "a73cfe96-be3c-5349-84fe-94d18f1ecc8a"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "SW4")(unit 1)))))
+(wire(pts(xy 471.1700 189.2300)(xy 473.7100 189.2300))(stroke(width 0)(type default))(uuid "077009a8-06cb-518c-b6d4-2f6d4968c674"))
+(label "RET2"(at 473.7100 189.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "86601932-5374-5a80-8f87-906000d42fb2"))
+(wire(pts(xy 461.0100 191.7700)(xy 458.4700 191.7700))(stroke(width 0)(type default))(uuid "2db952a5-60bb-5722-8cbd-33bc6170fded"))
+(label "AMP"(at 458.4700 191.7700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "c4811232-ff58-52e3-962c-56c3f39174a2"))
+(wire(pts(xy 471.1700 194.3100)(xy 473.7100 194.3100))(stroke(width 0)(type default))(uuid "ef88d937-7a7a-5400-b586-05667ecdb1b6"))
+(label "LINK"(at 473.7100 194.3100 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "a736fd3c-4a1a-5742-83ef-866d7fc8dce4"))
+(symbol(lib_id "Switch:SW_SPDT")(at 466.0900 191.7700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "f23c3895-046f-5bdb-94f2-ad4b2875c8e5")(property "Reference" "SW5"(at 466.0900 183.7700 0)(effects(font(size 1.2 1.2))))(property "Value" "FS2B"(at 466.0900 186.3100 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 466.0900 188.8500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "f7693892-c008-5727-a37f-e35ec8b72b8f"))(pin "2"(uuid "9720d1d6-59ba-5114-a3b9-680d2ea5ccaf"))(pin "3"(uuid "866205eb-8666-5536-9a62-70d7f57b8620"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "SW5")(unit 1)))))
+(wire(pts(xy 516.8900 189.2300)(xy 519.4300 189.2300))(stroke(width 0)(type default))(uuid "48173a95-28ab-5a94-8e15-3e36e316ad16"))
+(label "GND"(at 519.4300 189.2300 0)(effects(font(size 1.12 1.12))(justify left bottom))(uuid "086961b4-df4a-5423-a3d4-288b56adbce2"))
+(wire(pts(xy 506.7300 191.7700)(xy 504.1900 191.7700))(stroke(width 0)(type default))(uuid "68a83d0c-ee2c-5566-8a96-68f575162664"))
+(label "K2"(at 504.1900 191.7700 180)(effects(font(size 1.12 1.12))(justify right bottom))(uuid "e2ae0bfd-993e-5cc8-a3ea-bc7605fcdc39"))
+(no_connect(at 516.8900 194.3100)(uuid "a3e1d743-98d7-5c3e-b472-0a75464f4c39"))
+(symbol(lib_id "Switch:SW_SPDT")(at 511.8100 191.7700 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board no)(dnp no)(uuid "b31fe713-43b0-5469-9f13-ab25fdd860b9")(property "Reference" "SW6"(at 511.8100 183.7700 0)(effects(font(size 1.2 1.2))))(property "Value" "FS2C"(at 511.8100 186.3100 0)(effects(font(size 1.2 1.2))))(property "Footprint" ""(at 511.8100 188.8500 0)(hide yes)(effects(font(size 1.2 1.2))))(pin "1"(uuid "baccfab0-ff03-51b5-9d4a-3fb6856e17b1"))(pin "2"(uuid "b54a9b05-3d25-5905-a3c0-d624530a493b"))(pin "3"(uuid "00dd7070-7021-507c-acb1-28d7daafcc16"))(instances(project "RIFFVORA"(path "/8ed5616c-d95e-5054-9fa6-f1cc5c594087"(reference "SW6")(unit 1)))))
+(rectangle(start 396.0 144)(end 580.0 205)(stroke(width 0.32)(type default))(fill(type none))(uuid "ff73d2d8-aff7-5842-a39d-3b7ad1dfec27"))
+(text "10    /    Harness notes"(exclude_from_sim no)(at 399.0000 215.0000 0)(effects(font(size 2 2))(justify left))(uuid "ff395c5a-d739-5e22-8445-254a0aa478a9"))
+(text "IN   /   guitar tip        LINK   /   interswitch jumper        AMP   /   amplifier tip"(exclude_from_sim no)(at 399.0000 224.0000 0)(effects(font(size 1.32 1.32))(justify left))(uuid "414510a1-1d41-5ef1-85f9-8ef44d966928"))
+(text "J2 and J3   /   1 effect input, 2 ground, 3 return. Ground unused inputs in bypass."(exclude_from_sim no)(at 399.0000 233.0000 0)(effects(font(size 1.32 1.32))(justify left))(uuid "a44b8269-abaa-511f-b51c-383540841c6b"))
+(text "J4   /   1 drive anode, 2 common ground, 3 delay anode. Cathodes go to pole C."(exclude_from_sim no)(at 399.0000 242.0000 0)(effects(font(size 1.32 1.32))(justify left))(uuid "22e4a8be-f452-568f-aa70-2cdd1aa6b1c7"))
+(text "J5 through J10   /   1 counterclockwise, 2 wiper, 3 clockwise. Fit all three leads."(exclude_from_sim no)(at 399.0000 251.0000 0)(effects(font(size 1.32 1.32))(justify left))(uuid "e6ccdd91-7c3b-57c3-9850-8105d11c356f"))
+(text "External parts have no PCB footprint. H1 through H4 are unplated mounting holes."(exclude_from_sim no)(at 399.0000 260.0000 0)(effects(font(size 1.32 1.32))(justify left))(uuid "2d666384-17f8-5d7f-9f1c-3e0deb8a4a9c"))
+(text "Use isolated regulated 9 V DC only. Check polarity and switch continuity before fitting ICs."(exclude_from_sim no)(at 399.0000 269.0000 0)(effects(font(size 1.32 1.32))(justify left))(uuid "6f02d4ff-7fd1-5351-8837-dd7773ebccad"))
+(sheet_instances(path "/"(page "1"))))

@@ -1,0 +1,21 @@
+RIFFVORA A1 U1B feedback test, voltages relative to VB
+* BUF is driven by ideal U1A. AC-grounded supplies. No output saturation model.
+Vsig BUF 0 sin(0 0.1 1000)
+Eerr err 0 BUF INV 100000
+Rdom err pole 1k
+Cdom pole 0 1.9894368u
+Eout DRIVE 0 pole 0 1
+R7 INV HP 4.7k
+C11 HP 0 100n
+R8 INV GF 10k
+Rgain GF DRIVE 500k
+D2 INV DRIVE Dclip
+D3 DRIVE INV Dclip
+.model Dclip D(Is=2.5n N=1.74)
+C12 DRIVE INV 100p
+C13 DRIVE BLOCK 1u
+R9 BLOCK TONE 2.2k
+C14 TONE 0 10n
+Rlevel TONE 0 100k
+.tran 2u 15m 10m 2u
+.end

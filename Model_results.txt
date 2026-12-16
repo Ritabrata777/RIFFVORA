@@ -1,0 +1,11 @@
+Time 0%   2.700 kohm   60.8 ms
+Time 25%   8.582 kohm   128.9 ms
+Time 50%   13.811 kohm   190.4 ms
+Time 75%   18.489 kohm   242.2 ms
+Time 100%   22.700 kohm   288.3 ms
+Rf 10k   linear gain at 1 kHz (diodes open) 2.98 V/V   nonlinear peak at 100 mVpk input 0.295 V
+Rf 510k   linear gain at 1 kHz (diodes open) 98.88 V/V   nonlinear peak at 100 mVpk input 0.501 V
+Tone series 2200 ohms   4 kHz response -1.37 dB
+Tone series 27200 ohms   4 kHz response -16.85 dB
+Peak external loop magnitude 0.7843 (-2.11 dB)
+First pass at 1 kHz 0.458 V/V

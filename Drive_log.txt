@@ -1,0 +1,58 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-46 shared library
+stdout ** Creation Date: Oct 29 2026   04:58:07
+stdout ******
+> source Drive.cir
+stdout Note: No compatibility mode selected!
+stdout Circuit: RIFFVORA a1 u1b feedback test, voltages relative to vb
+> run
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout buf                                          0
+stdout err                                          0
+stdout inv                                          0
+stdout pole                                         0
+stdout drive                                        0
+stdout hp                                           0
+stdout gf                                           0
+stdout block                                        0
+stdout tone                                         0
+stdout eout#branch                                  0
+stdout eerr#branch                                  0
+stdout vsig#branch                                  0
+ Reference value :  1.00006e-02
+stdout No. of Data Rows : 2501
+> meas tran drive_max_hi max v(drive) from=12m to=15m
+stdout drive_max_hi        =  5.01321e-01 at=  1.42326e-02
+> meas tran drive_min_hi min v(drive) from=12m to=15m
+stdout drive_min_hi        =  -5.01321e-01 at=  1.27326e-02
+> alter rgain=0.01
+> run
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+stdout Using SPARSE 1.3 as Direct Linear Solver
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout buf                                          0
+stdout err                                          0
+stdout inv                                          0
+stdout pole                                         0
+stdout drive                                        0
+stdout hp                                           0
+stdout gf                                           0
+stdout block                                        0
+stdout tone                                         0
+stdout eout#branch                                  0
+stdout eerr#branch                                  0
+stdout vsig#branch                                  0
+stdout No. of Data Rows : 2501
+> meas tran drive_max_lo max v(drive) from=12m to=15m
+stdout drive_max_lo        =  2.96060e-01 at=  1.42173e-02
+> meas tran drive_min_lo min v(drive) from=12m to=15m
+stdout drive_min_lo        =  -2.96060e-01 at=  1.27173e-02
